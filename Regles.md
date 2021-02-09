@@ -1,12 +1,15 @@
-# EN
-Voici les règles : 
+## English
+Here are the rules:
 
-Tycoon
+*Tycoon
+
 4-6 players
 54 cards (13 for each suit + 2 jokers)
 
-P5R Version
+* P5R Version
+
 https://strangecastnews.com/tycoon-millionaire-persona-5-royal/
+
 •	3 rounds per game
 •	For each round, the person with 3 of Flowers starts
 •	3 is lowest, 2 is highest
@@ -29,4 +32,4 @@ o	2 for Poor
 o	1 for Beggar
 •	The winner is the one who has the most points at the end of the game.
 
-# FR
+## Français
