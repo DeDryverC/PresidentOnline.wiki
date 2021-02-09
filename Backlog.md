@@ -144,3 +144,17 @@ A user will have to complete a form with his informations. When it's done, he wi
 </details>
 
 ***
+
+*** US12 - As a user, I want to play at least one card during my turn
+
+<details>
+<summary>Details</summary>
+<br>
+## Description :<br>
+
+<br><br>
+## Critère de validation: <br>
+
+</details>
+
+***
