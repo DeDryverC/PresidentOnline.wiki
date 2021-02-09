@@ -77,7 +77,7 @@ A user will have to complete a form with his informations. When it's done, he wi
  oui
 <br><br>
 ## Critère de validation: <br>
-oui
+      This user story will be validated when a random user will be able to create a game and invit his friends
 </details>
 
 ***
@@ -89,7 +89,7 @@ oui
 oui
 <br><br>
 ## Critère de validation: <br>
-oui
+      This user story will be validated when a user will be able to watch his statistics
 </details>
 
 ***
@@ -102,7 +102,7 @@ oui
 oui
 <br><br>
 ## Critère de validation: <br>
-oui
+      This user story will be validated when a user will be able to watch his history
 </details>
 
 ***
@@ -114,7 +114,7 @@ oui
 oui
 <br><br>
 ## Critère de validation: <br>
-oui
+      This user story will be validated when a user will be able to see his score throughout the game
 </details>
 
 ***
@@ -126,7 +126,7 @@ oui
 oui
 <br><br>
 ## Critère de validation: <br>
-oui
+      This user story will be validated when a user will receive cards at the start of the game
 </details>
 
 ***
@@ -139,7 +139,7 @@ oui
 oui
 <br><br>
 ## Critère de validation: <br>
-oui
+      This user story will be validated when a user will be able to select a card
 </details>
 
 ***
@@ -153,7 +153,7 @@ oui
 oui
 <br><br>
 ## Critère de validation: <br>
-oui
+      This user story is validated if a user can play a card during a game
 </details>
 
 ***
