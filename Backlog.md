@@ -62,7 +62,7 @@ A user will have to complete a form with his informations. When it's done, he wi
 <details>
 <summary>Détails</summary>
 <br>
-## Description :
+## Description :<br>
 If a user want to play with some friends, the game room will have a unique code 
 that will determine in which room the players are. If a user want to join his friends, he will just need to enter this code and press a button to 
 join the room when his friends are 
