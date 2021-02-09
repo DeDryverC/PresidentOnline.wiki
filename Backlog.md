@@ -74,10 +74,10 @@ A user will have to complete a form with his informations. When it's done, he wi
 <summary>Détails</summary>
 <br>
 ## Description :<br>
-
+ oui
 <br><br>
 ## Critère de validation: <br>
-
+oui
 </details>
 
 ***
@@ -86,24 +86,23 @@ A user will have to complete a form with his informations. When it's done, he wi
 <summary>Détails</summary>
 <br>
 ## Description :<br>
-
+oui
 <br><br>
 ## Critère de validation: <br>
-
+oui
 </details>
 
 ***
 ### US8 - As a user, I want to be able to see the history of my games
 
-
 <details>
 <summary>Détails</summary>
 <br>
 ## Description :<br>
-
+oui
 <br><br>
 ## Critère de validation: <br>
-
+oui
 </details>
 
 ***
@@ -112,10 +111,10 @@ A user will have to complete a form with his informations. When it's done, he wi
 <summary>Détails</summary>
 <br>
 ## Description :<br>
-
+oui
 <br><br>
 ## Critère de validation: <br>
-
+oui
 </details>
 
 ***
@@ -124,10 +123,10 @@ A user will have to complete a form with his informations. When it's done, he wi
 <summary>Détails</summary>
 <br>
 ## Description :<br>
-
+oui
 <br><br>
 ## Critère de validation: <br>
-
+oui
 </details>
 
 ***
@@ -137,10 +136,10 @@ A user will have to complete a form with his informations. When it's done, he wi
 <summary>Details</summary>
 <br>
 ## Description :<br>
-
+oui
 <br><br>
 ## Critère de validation: <br>
-
+oui
 </details>
 
 ***
@@ -151,10 +150,10 @@ A user will have to complete a form with his informations. When it's done, he wi
 <summary>Details</summary>
 <br>
 ## Description :<br>
-
+oui
 <br><br>
 ## Critère de validation: <br>
-
+oui
 </details>
 
 ***
