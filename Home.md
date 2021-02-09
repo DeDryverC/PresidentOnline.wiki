@@ -1,6 +1,5 @@
-### Projet Dev Web 2TI
+# Projet Dev Web 2TI
 
-***
 ## Membres
 * Degives Florian
 * Cruz Gabriel
