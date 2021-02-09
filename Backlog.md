@@ -145,7 +145,7 @@ A user will have to complete a form with his informations. When it's done, he wi
 
 ***
 
-*** US12 - As a user, I want to play at least one card during my turn
+### US12 - As a user, I want to play at least one card during my turn
 
 <details>
 <summary>Details</summary>
