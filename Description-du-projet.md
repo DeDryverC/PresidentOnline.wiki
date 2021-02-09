@@ -5,7 +5,7 @@ Nous avons choisit de faire un site pour jouer au jeu de carte président online
 
 ## Règle : 
 
-Les règles se trouvent sur cette page ci :
+Les règles se trouvent [ici](https://www.fetedujeu.org/jeux-societe/cartes/president/)
 
 ## Client :
 
