@@ -120,6 +120,7 @@ A user will have to complete a form with his informations. When it's done, he wi
 
 ***
 ### US10 - As a user, I want to receive cards to play the game
+<details>
 <summary>Détails</summary>
 <br>
 ## Description :<br>
@@ -132,7 +133,8 @@ A user will have to complete a form with his informations. When it's done, he wi
 ***
 
 ### US11 - As a user, I want to be able to pick the card I want to play and use it on the board
-<summary>Détails</summary>
+<details>
+<summary>Details</summary>
 <br>
 ## Description :<br>
 
