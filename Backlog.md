@@ -45,7 +45,7 @@ A user will have to complete a form with his informations. When it's done, he wi
 <summary>Détails</summary>
 <br>
 ## Description :<br>
-      If u play online game, you know that a user need to find a game with other players 
+      If u play online game, you know that a user need to find a game with other players if he wants to play a game. So, every user will need to click on a button that will try to find 3 or more other players in order to create a game room with these players
 <br><br>
 ## Critère de validation: <br>
       This user story is validated when a user is able to find a game 
@@ -58,9 +58,13 @@ A user will have to complete a form with his informations. When it's done, he wi
 <summary>Détails</summary>
 <br>
 ## Description :<br>
+
+      If a user want to play with some friends, the game room will have a unique code 
+      that will determine in which room the players are. If a user want to join his friends, he will just need to enter this code and press a button to 
+      join the room when his friends are
 <br><br>
 ## Critère de validation: <br>
-    
+      This user story will be validated when a user can join other players by using the code of the room
 </details>
 
 ***
