@@ -135,7 +135,7 @@ oui
 
 ***
 
-### US11 - As a user, I want to be able to pick the card I want to play and use it on the board
+### US11 - As a user, I want to be able to pick the card I want to play and use it on the board, or pass
 <details>
 <summary>Details</summary>
 <br>
@@ -148,16 +148,3 @@ oui
 
 ***
 
-### US12 - As a user, I want to play at least one card during my turn
-
-<details>
-<summary>Details</summary>
-<br>
-## Description :<br>
-oui
-<br><br>
-## Critère de validation: <br>
-      This user story is validated if a user can play a card during a game
-</details>
-
-***
