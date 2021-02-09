@@ -15,9 +15,52 @@ A user will have to complete a form with his informations. When it's done, he wi
 ***
 
 ### US2 - As a user, I would like to log in on the website with my logs in order to enjoy the features of it
+<details>
+<summary>Détails</summary>
+<br>
+## Description :<br>
+     A user will have access to a log in page. He will have to use his logs to log in to the website and be able to play
+<br><br>
+## Critère de validation: <br>
+     This user story will be validated when a user will be able to log in to the website
+</details>
+
+***
 
 ### US3 - As a user, I would like to have an easy access to the rules of "President" in order to understand how to play
+<details>
+<summary>Détails</summary>
+<br>
+## Description :<br>
+      If a user is a beginner, or just don't know the rules, he will need to have access to the rules before start playing
+ <br><br>
+## Critère de validation: <br>
+      This user story is validated when a user has an access to a page containing the rules
+</details>
+
+***
 
 ### US4 - As a user, I would like to be able to find a game in order to play
+<details>
+<summary>Détails</summary>
+<br>
+## Description :<br>
+      If u play online game, you know that a user need to find a game with other players 
+<br><br>
+## Critère de validation: <br>
+      This user story is validated when a user is able to find a game 
+</details>
+
+***
 
 ### US5 - As a user, I would like to join a game with a code in order to play with some friends
+<details>
+<summary>Détails</summary>
+<br>
+## Description :<br>
+<br><br>
+## Critère de validation: <br>
+    
+</details>
+
+***
