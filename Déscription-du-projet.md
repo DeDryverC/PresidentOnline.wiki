@@ -1,6 +1,0 @@
-## Description :
-Dans le cadre du cours de développement web en 2ème, il nous a été demandé de faire un site web comprenant une architecture frontend - backend, des technique de développement, et de la sécurité.
-
-Nous avons choisit de faire un site pour jouer au jeu de carte président online. Nous voulons développer un site qui permettrais quiconque de jouer au président avec ses amis.
-
- 
