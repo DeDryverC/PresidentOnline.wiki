@@ -1,4 +1,4 @@
-### <u>Different user stories</u><br><br>
+### <u>Different user stories</u><br></br>
 
 ###US1 - As a user, I want to be able to sign in on the website in order to have an account
 
