@@ -78,7 +78,7 @@ This user story will be validated when a user can join other players by using th
 <summary>Détails</summary>
 <br>
 ## Description :<br>
- oui
+ In case of a user want to play with his friends, he will be able to create a lobby, and invite his friends with a code
 <br><br>
 ## Critère de validation: <br>
       This user story will be validated when a random user will be able to create a game and invit his friends
@@ -90,7 +90,7 @@ This user story will be validated when a user can join other players by using th
 <summary>Détails</summary>
 <br>
 ## Description :<br>
-oui
+If a user want to follow his improvement, he will be able to check his stats, the stats will contain the win rate and "other stats"
 <br><br>
 ## Critère de validation: <br>
       This user story will be validated when a user will be able to watch his statistics
@@ -115,7 +115,7 @@ oui
 <summary>Détails</summary>
 <br>
 ## Description :<br>
-oui
+A user will be able to check the score throughout the game in order to compare with the opponents
 <br><br>
 ## Critère de validation: <br>
       This user story will be validated when a user will be able to see his score throughout the game
@@ -127,7 +127,7 @@ oui
 <summary>Détails</summary>
 <br>
 ## Description :<br>
-oui
+A user need cards to play "President". At the start of each round, the computer will distribute cards randomly to the differents players
 <br><br>
 ## Critère de validation: <br>
       This user story will be validated when a user will receive cards at the start of the game
@@ -140,7 +140,7 @@ oui
 <summary>Details</summary>
 <br>
 ## Description :<br>
-oui
+In order to play correctly, a user will need to choose a card to play every round. He will choose it with the click of his mouse
 <br><br>
 ## Critère de validation: <br>
       This user story will be validated when a user will be able to select a card
