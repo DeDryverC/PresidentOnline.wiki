@@ -3,7 +3,7 @@
 
 ***
 # Rapports
-1. [Description du projet](https://github.com/DeDryverC/PresidentOnline/wiki/Description-du-projet)
+1. [Description](https://github.com/DeDryverC/PresidentOnline/wiki/Description-du-projet)
 
 2. [Backlog](https://github.com/DeDryverC/PresidentOnline/wiki/Backlog)
 
