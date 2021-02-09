@@ -68,3 +68,77 @@ A user will have to complete a form with his informations. When it's done, he wi
 </details>
 
 ***
+
+### US6 - As a user, I would like to create a game to invite my friends to play with me
+<details>
+<summary>Détails</summary>
+<br>
+## Description :<br>
+
+<br><br>
+## Critère de validation: <br>
+
+</details>
+
+***
+### US7 - As a user, I want to view my statistics so I can see how I’ve improved
+<details>
+<summary>Détails</summary>
+<br>
+## Description :<br>
+
+<br><br>
+## Critère de validation: <br>
+
+</details>
+
+***
+### US8 - As a user, I want to be able to see the history of my games
+
+
+<details>
+<summary>Détails</summary>
+<br>
+## Description :<br>
+
+<br><br>
+## Critère de validation: <br>
+
+</details>
+
+***
+### US9 - As a user, I want to be able to see my score throughout the game
+<details>
+<summary>Détails</summary>
+<br>
+## Description :<br>
+
+<br><br>
+## Critère de validation: <br>
+
+</details>
+
+***
+### US10 - As a user, I want to receive cards to play the game
+<summary>Détails</summary>
+<br>
+## Description :<br>
+
+<br><br>
+## Critère de validation: <br>
+
+</details>
+
+***
+
+### US11 - As a user, I want to be able to pick the card I want to play and use it on the board
+<summary>Détails</summary>
+<br>
+## Description :<br>
+
+<br><br>
+## Critère de validation: <br>
+
+</details>
+
+***
