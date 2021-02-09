@@ -103,7 +103,7 @@ If a user want to follow his improvement, he will be able to check his stats, th
 <summary>Détails</summary>
 <br>
 ## Description :<br>
-oui
+A user will be able to check his game history in order to check how was the last games
 <br><br>
 ## Critère de validation: <br>
       This user story will be validated when a user will be able to watch his history
