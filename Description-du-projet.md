@@ -9,6 +9,6 @@ Les règles se trouvent [ici](https://www.fetedujeu.org/jeux-societe/cartes/pres
 
 ## Client / Utilisateur :
 
-Le client se trouve être un de nos amis proches qui aime jouer régulièrement avec ses amis en ligne a des petits jeux qui ne demandent qu'un navigateur (loup-garou, pictionnary, uno, ...), surtout dans le contexte actuel ou les contacts réels sont fort limités. Il apprécie les jeux de cartes et il était déçu de ne pas avoir l'occasion de jouer au président en ligne, jeu auquel il jouait régulièrement avant la crise.
+Le client se trouve être un de nos amis proches qui aime jouer régulièrement avec ses amis en ligne a des petits jeux qui ne demandent qu'un navigateur (loup-garou, pictionnary, uno, ...), surtout dans le contexte actuel ou les contacts réels sont fort limités. Il apprécie les jeux de cartes et il était déçu de ne pas avoir l'occasion de jouer au président en ligne, jeu auquel il jouait régulièrement avant la crise. <br>
 Lorsque le jeu sera disponible il y jouera régulièrement mais n'en sera pas le seul utilisateur, étant donné que ses amis jouerons avec lui. En dehors de lui et ses ami n'importe quel internaute pourra devenir un utilisateur si il le souhaite, pour jouer lui aussi avec ses amis.
  
