@@ -10,4 +10,4 @@
 ***
 # Pages utiles
 
-* [Regles](https://github.com/DeDryverC/PresidentOnline/wiki/Regles)
+* [Rules](https://github.com/DeDryverC/PresidentOnline/wiki/Rules)
