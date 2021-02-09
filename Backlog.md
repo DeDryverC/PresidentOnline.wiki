@@ -5,23 +5,14 @@
 <details>
 <summary>Détails</summary>
 <br>
->Description :<br>
+## Description :<br>
 A user will have to complete a form with his informations. When it's done, he will click on a button that will send all these informations to our 
       database and will move the user to the log in page.
->Critère de validation:<br>
+## Critère de validation: <br>
     This user story will be validated when a user will be able to sign in
 </details>
 
 ***
-<details>
-<summary>Détails</summary>
-<br>
->Description :<br>
-      A user will have to complete a form with his informations. When it's done, he will click on a button that will send all these informations to our 
-      database and will move the user to the log in page.
->Critère de validation:<br>
-      This user story will be validated when a user will be able to sign in
-</details>
 
 ### US2 - As a user, I would like to log in on the website with my logs in order to enjoy the features of it
 
