@@ -1,3 +1,21 @@
+# English
+
+## Description:
+As part of the web development course in 2nd year, we were asked to make a website including a frontend - backend architecture, development techniques, and security.
+
+We have chosen to make a site to play the president card game online. We want to develop a site that allows anyone to play president with their friends. We will use rules that we have defined on the site, because there are several ways to play president. It will be possible to create games thanks to a code in order to play with friends.
+
+## Rules : 
+
+The rules can be found here [here](https://www.fetedujeu.org/jeux-societe/cartes/president/)
+
+## Client / User : 
+
+The client happens to be one of our close friends who likes to play regularly with his friends online has little games that only require a browser (werewolf, pictionnary, uno, ...), especially in the current context or real contacts are very limited. He enjoys card games and was disappointed that he did not have the opportunity to play President online, a game he played regularly before the crisis. <br>
+When the game is available he will play it regularly but will not be the only user, since his friends will play with him. Apart from him and his friends, any Internet user can become a user if he wishes, to play with his friends too.
+
+# Français
+
 ## Description :
 Dans le cadre du cours de développement web en 2ème, il nous a été demandé de faire un site web comprenant une architecture frontend - backend, des technique de développement, et de la sécurité.
 
