@@ -31,6 +31,9 @@ Here are the rules:
   * 1 for Beggar
 * The winner is the one who has the most points at the end of the game.
 
+***
+
+
 ## Français
 
 * 3 manches par parties
