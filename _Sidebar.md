@@ -10,4 +10,4 @@
 ***
 # Pages utiles
 
-* [Règles alternatives](https://github.com/DeDryverC/PresidentOnline/wiki/Rules)
+* [Règles alternatives](https://github.com/DeDryverC/PresidentOnline/wiki/Règles-alt)
