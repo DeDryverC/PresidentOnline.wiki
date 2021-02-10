@@ -26,6 +26,8 @@ Here are the rules :
 
 * When a round is over (and there is a new president, beggar etc), the beggar starts the next round.
 
+***
+
 
 # Français : 
 Voici les règles : 
