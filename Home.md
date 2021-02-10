@@ -1,6 +1,6 @@
 # Projet Dev Web 2TI
 
-## Membres
+## Membres / Members
 * Degives Florian
 * Cruz Gabriel
 * Bombaert Andréas
