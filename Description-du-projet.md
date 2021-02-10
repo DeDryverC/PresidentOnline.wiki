@@ -7,7 +7,7 @@ We have chosen to make a site to play the president card game online. We want to
 
 ## Rules : 
 
-The rules can be found here [here](https://www.fetedujeu.org/jeux-societe/cartes/president/)
+The rules can be found here [here](https://github.com/DeDryverC/PresidentOnline/wiki/Règles)
 
 ## Client / User : 
 
@@ -23,7 +23,7 @@ Nous avons choisit de faire un site pour jouer au jeu de carte président online
 
 ## Règle : 
 
-Les règles se trouvent [ici](https://www.fetedujeu.org/jeux-societe/cartes/president/)
+Les règles se trouvent [ici](https://github.com/DeDryverC/PresidentOnline/wiki/Règles)
 
 ## Client / Utilisateur :
 
