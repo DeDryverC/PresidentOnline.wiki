@@ -1,4 +1,4 @@
-#English : 
+# English : 
 Here are the rules : 
 
 * All cards are dealt to the players.
