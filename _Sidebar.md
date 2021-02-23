@@ -9,5 +9,5 @@
 
 # Pages utiles
 
-* [Règles](https://github.com/DeDryverC/PresidentOnline/wiki/Rules)
-* [Règles alternatives](https://github.com/DeDryverC/PresidentOnline/wiki/Alt-rules)
+* [Rules](https://github.com/DeDryverC/PresidentOnline/wiki/Rules)
+* [Alt-Rules](https://github.com/DeDryverC/PresidentOnline/wiki/Alt-rules)
