@@ -1,5 +1,5 @@
 ### <u>Different users</u>
-1. Non-connected users : can only login to their account or create one if they do not have one yet
+1. Non-connected users : can either play as a guest or login to their account or create one if they do not have one yet, or create one
 1. Connected users : can either start a game, join one or disconnect from their account
 1. Admin account : this account is restricted to the devs for tests and improvement purposes
 
