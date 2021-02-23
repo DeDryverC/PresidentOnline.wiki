@@ -6,6 +6,9 @@ We have chosen to make a site to play the president card game online. We want to
 The website will allow you to create an account, create tables, see the rules, personalize your account...
 
 In game, you will be able to play president, according to the rules of the website, as if you were among friends around a table.
+A text chat will be accessible for every user to communicate with other players
+
+We want the website to be running using React as frontend and Node.js coupled with MySQL as backend.
 
 ## Rules : 
 
