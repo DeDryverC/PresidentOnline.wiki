@@ -3,6 +3,10 @@ As part of the web development course in 2nd year, we were asked to make a websi
 
 We have chosen to make a site to play the president card game online. We want to develop a site that allows anyone to play president with their friends. We will use rules that we have defined on the site, because there are several ways to play president. It will be possible to create games thanks to a code in order to play with friends.
 
+The website will allow you to create an account, create tables, see the rules, personalize your account...
+
+In game, you will be able to play president, according to the rules of the website, as if you were among friends around a table.
+
 ## Rules : 
 
 The rules can be found here [here](https://github.com/DeDryverC/PresidentOnline/wiki/Règles)
