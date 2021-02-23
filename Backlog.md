@@ -5,7 +5,21 @@
 
 ### <u>Different user stories</u>
 
-### US1 - As a user, I want to be able to sign in on the website in order to have an account
+
+### US1 - As a user, I would like to have access to the home page of the website.
+
+<details>
+<summary>Détails</summary>
+<br>
+## Description :<br>
+A user can be able to have access to a simple home page with any navigator<br><br>
+## Critère de validation: <br>
+    This user story will be validated when a user can open the home page on a navigator (at the moment, in local)
+</details>
+
+***
+
+### US2 - As a user, I want to be able to sign in on the website in order to have an account
 
 <details>
 <summary>Détails</summary>
@@ -19,7 +33,7 @@ A user will have to complete a form with his informations. When it's done, he wi
 
 ***
 
-### US2 - As a user, I would like to log in on the website with my logs in order to enjoy the features of it
+### US3 - As a user, I would like to log in on the website with my logs in order to enjoy the features of it
 <details>
 <summary>Détails</summary>
 <br>
@@ -32,7 +46,7 @@ A user will have to complete a form with his informations. When it's done, he wi
 
 ***
 
-### US3 - As a user, I would like to have an easy access to the rules of "President" in order to understand how to play
+### US4 - As a user, I would like to have an easy access to the rules of "President" in order to understand how to play
 <details>
 <summary>Détails</summary>
 <br>
@@ -45,7 +59,7 @@ A user will have to complete a form with his informations. When it's done, he wi
 
 ***
 
-### US4 - As a user, I would like to be able to find a game in order to play
+### US5 - As a user, I would like to be able to find a game in order to play
 <details>
 <summary>Détails</summary>
 <br>
@@ -58,7 +72,7 @@ A user will have to complete a form with his informations. When it's done, he wi
 
 ***
 
-### US5 - As a user, I would like to join a game with a code in order to play with some friends
+### US6 - As a user, I would like to join a game with a code in order to play with some friends
 <details>
 <summary>Détails</summary>
 <br>
@@ -73,7 +87,7 @@ This user story will be validated when a user can join other players by using th
 
 ***
 
-### US6 - As a user, I would like to create a game to invite my friends to play with me
+### US7 - As a user, I would like to create a game to invite my friends to play with me
 <details>
 <summary>Détails</summary>
 <br>
@@ -85,7 +99,7 @@ This user story will be validated when a user can join other players by using th
 </details>
 
 ***
-### US7 - As a user, I want to view my statistics so I can see how I’ve improved
+### US8 - As a user, I want to view my statistics so I can see how I’ve improved
 <details>
 <summary>Détails</summary>
 <br>
@@ -97,7 +111,7 @@ If a user want to follow his improvement, he will be able to check his stats, th
 </details>
 
 ***
-### US8 - As a user, I want to be able to see the history of my games
+### US9 - As a user, I want to be able to see the history of my games
 
 <details>
 <summary>Détails</summary>
@@ -110,7 +124,7 @@ A user will be able to check his game history in order to check how was the last
 </details>
 
 ***
-### US9 - As a user, I want to be able to see my score throughout the game
+### US10 - As a user, I want to be able to see my score throughout the game
 <details>
 <summary>Détails</summary>
 <br>
@@ -122,7 +136,7 @@ A user will be able to check the score throughout the game in order to compare w
 </details>
 
 ***
-### US10 - As a user, I want to receive cards to play the game
+### US11 - As a user, I want to receive cards to play the game
 <details>
 <summary>Détails</summary>
 <br>
@@ -135,7 +149,7 @@ A user need cards to play "President". At the start of each round, the computer 
 
 ***
 
-### US11 - As a user, I want to be able to pick the card I want to play and use it on the board, or pass
+### US12 - As a user, I want to be able to pick the card I want to play and use it on the board, or pass
 <details>
 <summary>Details</summary>
 <br>
