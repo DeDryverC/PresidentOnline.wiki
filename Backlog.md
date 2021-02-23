@@ -161,10 +161,36 @@ In order to play correctly, a user will need to choose a card to play every roun
 </details>
 
 ***
+### US13 - As a admin, I would like to have administration tools on the accounts of the members of the site.
+<details>
+<summary>Details</summary>
+<br>
 
-### US13 - As a user, I would like to have a chat in order to be able to communicate with the other players / members of the site.
+US13.1 - As a admin, I would like to have the option to delete a member's account in order to remove malicious people.
 
-* US13.1 - As a user, I would like to have a chat in the home page to be able to find random players and play with them.
+US13.2 - As a admin, I would like to be able to see all the games that are in progress, so that I can moderate the games.
+
+US13.3 - As a admin, I would like to be able to enter invisible games, in order to punish dangerous or prohibited behavior.
+
+US13.4 - As a admin, I would like to have the possibility to see the history of the whole site, in order to better detect problems.
+</details>
+
+***
+### US14 - As a user, I want to be able to have a mailbox, in order to recieve all important informations directly in the home page to see them quickly.
+<details>
+<summary>Details</summary>
+<br>
+## Description :<br>
+In order to receive important information quickly, you would need a mailbox, to receive news, information from administrators, but also to see the penalties that I received if I acted badly in the chat, etc. (if the US15 is finished.)
+<br><br>
+## Critère de validation: <br>
+      This user story will be validated when a user will be able to open the mailbox, to see informations, and if there is any informations, a notification next to the mailbox logo.
+</details>
+
+***
+### US15 - As a user, I would like to have a chat in order to be able to communicate with the other players / members of the site.
+
+* US15.1 - As a user, I would like to have a chat in the home page to be able to find random players and play with them.
 
 <details>
 <summary>Details</summary>
@@ -177,7 +203,7 @@ In order to find playmates, I would like to have a messaging service on the home
 ***
 </details>
 
-* US13.2 - As a user, I would like to be able to speak in a chat in games in order to discuss with the participants, and to have social interactions
+* US15.2 - As a user, I would like to be able to speak in a chat in games in order to discuss with the participants, and to have social interactions
 <details>
 <summary>Details</summary>
 <br>
@@ -188,20 +214,5 @@ In order to be able to have a social dimension, I would like to be able to discu
       This user story will be validated when a user can read, write and send messages in the game chat.
 ***
 </details>
-
-***
-### US14 - As a admin, I would like to have administration tools on the accounts of the members of the site.
-<details>
-<summary>Details</summary>
-<br>
-
-US14.1 - As a admin, I would like to have the option to delete a member's account in order to remove malicious people.
-
-US14.2 - As a admin, I would like to be able to see all the games that are in progress, so that I can moderate the games.
-
-US14.3 - As a admin, I would like to be able to enter invisible games, in order to punish dangerous or prohibited behavior.
-
-US14.4 - As a admin, I would like to have the possibility to see the history of the whole site, in order to better detect problems.
-
 
 ***
