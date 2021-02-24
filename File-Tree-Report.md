@@ -2,7 +2,7 @@
 
 The presence of backend files is currently broken down into several parts :
 * Configdb/
-> Link our backend and our database
+> Link our backend to our database
 * controllers/
 > MVC, SQL requests, 
 * nodes_modules/
