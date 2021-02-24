@@ -19,47 +19,20 @@ A user can be able to have access to a simple home page with any navigator<br><b
 
 ***
 
-### US2 - As a user, I want to be able to sign in on the website in order to have an account
+### US2 - As a user, I would like to be able to connect as a guest without creating an account
 
 <details>
 <summary>Détails</summary>
 <br>
 ## Description :<br>
-A user will have to complete a form with his informations. When it's done, he will click on a button that will send all these informations to our 
-      database and will move the user to the log in page. <br><br>
+A user can be able to play on the website without creating an account, he will have a temporary account as a guest<br><br>
 ## Critère de validation: <br>
-    This user story will be validated when a user will be able to sign in
+    This user story will be validated when a user can games as a guest user
 </details>
 
 ***
 
-### US3 - As a user, I would like to log in on the website with my logs in order to enjoy the features of it
-<details>
-<summary>Détails</summary>
-<br>
-## Description :<br>
-     A user will have access to a log in page. He will have to use his logs to log in to the website and be able to play
-<br><br>
-## Critère de validation: <br>
-     This user story will be validated when a user will be able to log in to the website
-</details>
-
-***
-
-### US4 - As a user, I would like to have an easy access to the rules of "President" in order to understand how to play
-<details>
-<summary>Détails</summary>
-<br>
-## Description :<br>
-      If a user is a beginner, or just don't know the rules, he will need to have access to the rules before start playing
- <br><br>
-## Critère de validation: <br>
-      This user story is validated when a user has an access to a page containing the rules
-</details>
-
-***
-
-### US5 - As a user, I would like to be able to find a game in order to play
+### US3 - As a user, I would like to be able to find a game in order to play
 <details>
 <summary>Détails</summary>
 <br>
@@ -72,7 +45,7 @@ A user will have to complete a form with his informations. When it's done, he wi
 
 ***
 
-### US6 - As a user, I would like to join a game with a code in order to play with some friends
+### US4 - As a user, I would like to join a game with a code in order to play with some friends
 <details>
 <summary>Détails</summary>
 <br>
@@ -87,7 +60,7 @@ This user story will be validated when a user can join other players by using th
 
 ***
 
-### US7 - As a user, I would like to create a game to invite my friends to play with me
+### US5 - As a user, I would like to create a game to invite my friends to play with me
 <details>
 <summary>Détails</summary>
 <br>
@@ -99,44 +72,8 @@ This user story will be validated when a user can join other players by using th
 </details>
 
 ***
-### US8 - As a user, I want to view my statistics so I can see how I’ve improved
-<details>
-<summary>Détails</summary>
-<br>
-## Description :<br>
-If a user want to follow his improvement, he will be able to check his stats, the stats will contain the win rate and "other stats"
-<br><br>
-## Critère de validation: <br>
-      This user story will be validated when a user will be able to watch his statistics
-</details>
 
-***
-### US9 - As a user, I want to be able to see the history of my games
-
-<details>
-<summary>Détails</summary>
-<br>
-## Description :<br>
-A user will be able to check his game history in order to check how was the last games
-<br><br>
-## Critère de validation: <br>
-      This user story will be validated when a user will be able to watch his history
-</details>
-
-***
-### US10 - As a user, I want to be able to see my score throughout the game
-<details>
-<summary>Détails</summary>
-<br>
-## Description :<br>
-A user will be able to check the score throughout the game in order to compare with the opponents
-<br><br>
-## Critère de validation: <br>
-      This user story will be validated when a user will be able to see his score throughout the game
-</details>
-
-***
-### US11 - As a user, I want to receive cards to play the game
+### US6 - As a user, I want to receive cards to play the game
 <details>
 <summary>Détails</summary>
 <br>
@@ -149,7 +86,7 @@ A user need cards to play "President". At the start of each round, the computer 
 
 ***
 
-### US12 - As a user, I want to be able to pick the card I want to play and use it on the board, or pass
+### US7 - As a user, I want to be able to pick the card I want to play and use it on the board, or pass
 <details>
 <summary>Details</summary>
 <br>
@@ -161,7 +98,91 @@ In order to play correctly, a user will need to choose a card to play every roun
 </details>
 
 ***
-### US13 - As a admin, I would like to have administration tools on the accounts of the members of the site.
+
+
+### US8 - As a user, I want to be able to sign in on the website in order to have an account
+
+<details>
+<summary>Détails</summary>
+<br>
+## Description :<br>
+A user will have to complete a form with his informations. When it's done, he will click on a button that will send all these informations to our 
+      database and will move the user to the log in page. <br><br>
+## Critère de validation: <br>
+    This user story will be validated when a user will be able to sign in
+</details>
+
+***
+
+### US9 - As a user, I would like to log in on the website with my logs in order to enjoy the features of it
+<details>
+<summary>Détails</summary>
+<br>
+## Description :<br>
+     A user will have access to a log in page. He will have to use his logs to log in to the website and be able to play
+<br><br>
+## Critère de validation: <br>
+     This user story will be validated when a user will be able to log in to the website
+</details>
+
+***
+
+### US10 - As a user, I would like to have an easy access to the rules of "President" in order to understand how to play
+<details>
+<summary>Détails</summary>
+<br>
+## Description :<br>
+      If a user is a beginner, or just don't know the rules, he will need to have access to the rules before start playing
+ <br><br>
+## Critère de validation: <br>
+      This user story is validated when a user has an access to a page containing the rules
+</details>
+
+***
+
+### US11 - As a user, I want to view my statistics so I can see how I’ve improved
+<details>
+<summary>Détails</summary>
+<br>
+## Description :<br>
+If a user want to follow his improvement, he will be able to check his stats, the stats will contain the win rate and "other stats"
+<br><br>
+## Critère de validation: <br>
+      This user story will be validated when a user will be able to watch his statistics
+</details>
+
+***
+### US12 - As a user, I want to be able to see the history of my games
+
+<details>
+<summary>Détails</summary>
+<br>
+## Description :<br>
+A user will be able to check his game history in order to check how was the last games
+<br><br>
+## Critère de validation: <br>
+      This user story will be validated when a user will be able to watch his history
+</details>
+
+***
+
+### US13 - As a user, I want to be able to have a mailbox, in order to recieve all important informations directly in the home page to see them quickly.
+<details>
+<summary>Details</summary>
+<br>
+## Description :<br>
+In order to receive important information quickly, you would need a mailbox, to receive news, information from administrators, but also to see the penalties that I received if I acted badly in the chat, etc. (if the US15 is finished.)
+<br><br>
+## Critère de validation: <br>
+      This user story will be validated when a user will be able to open the mailbox, to see informations, and if there is any informations, a notification next to the mailbox logo.
+</details>
+
+***
+
+
+
+
+### US14 - As a admin, I would like to have administration tools on the accounts of the members of the site.
 <details>
 <summary>Details</summary>
 <br>
@@ -176,18 +197,7 @@ US13.4 - As a admin, I would like to have the possibility to see the history of 
 </details>
 
 ***
-### US14 - As a user, I want to be able to have a mailbox, in order to recieve all important informations directly in the home page to see them quickly.
-<details>
-<summary>Details</summary>
-<br>
-## Description :<br>
-In order to receive important information quickly, you would need a mailbox, to receive news, information from administrators, but also to see the penalties that I received if I acted badly in the chat, etc. (if the US15 is finished.)
-<br><br>
-## Critère de validation: <br>
-      This user story will be validated when a user will be able to open the mailbox, to see informations, and if there is any informations, a notification next to the mailbox logo.
-</details>
 
-***
 ### US15 - As a user, I would like to have a chat in order to be able to communicate with the other players / members of the site.
 
 * US15.1 - As a user, I would like to have a chat in the home page to be able to find random players and play with them.
@@ -216,3 +226,18 @@ In order to be able to have a social dimension, I would like to be able to discu
 </details>
 
 ***
+
+
+### US16 - As a user, I want to be able to see my score throughout the game
+<details>
+<summary>Détails</summary>
+<br>
+## Description :<br>
+A user will be able to check the score throughout the game in order to compare with the opponents
+<br><br>
+## Critère de validation: <br>
+      This user story will be validated when a user will be able to see his score throughout the game
+</details>
+
+***
+
