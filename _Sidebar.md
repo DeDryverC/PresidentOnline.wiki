@@ -7,6 +7,7 @@
 2. [Backlog](https://github.com/DeDryverC/PresidentOnline/wiki/Backlog)
 3. [Technology-Choices-Report](https://github.com/DeDryverC/PresidentOnline/wiki/Technology-Choices-Report)
 4. [File Tree Report](https://github.com/DeDryverC/PresidentOnline/wiki/File-Tree-Report)
+5. [Bibliography](https://github.com/DeDryverC/PresidentOnline/wiki/Bibliographie)
 
 # Pages utiles
 
