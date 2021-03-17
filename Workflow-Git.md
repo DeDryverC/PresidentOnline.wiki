@@ -13,4 +13,4 @@ And finally, we will make sure that the branches respect the order of the US. Go
 
 ## Teamwork and applications : 
 
-We are not going to use github's own tools, we will mostly use git extensions on our various code editors which work well and which we know well.
+Most of us are not going to use Github's own tools, as we will mostly use git extensions on our various code editors which work well and which we know well. However, one of us (Gabrielle) uses the Github Desktop app to let him clone and commit files easier.
