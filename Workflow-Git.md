@@ -1,4 +1,5 @@
-## Workflow
+## Workflow 👍 
+
 
 For our workflow, we thought of making a branch system by US, as that each US will have its own backup and it will be easier in case of loss of code or if someone rewrites on some code.
 
@@ -9,3 +10,7 @@ In order to make the git cleaner, before each merge, you will have to do some te
 
 
 And finally, we will make sure that the branches respect the order of the US. Going from the 1st to the last according to our Trello
+
+## Teamwork and applications : 
+
+We are not going to use github's own tools, we will mostly use git extensions on our various code editors which work well and which we know well.
