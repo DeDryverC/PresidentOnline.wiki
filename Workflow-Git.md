@@ -1,4 +1,4 @@
-## Workflow 👍 
+## Workflow : 
 
 
 For our workflow, we thought of making a branch system by US, as that each US will have its own backup and it will be easier in case of loss of code or if someone rewrites on some code.
