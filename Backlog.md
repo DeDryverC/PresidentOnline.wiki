@@ -24,11 +24,11 @@ This page should contain :
 ## Critère de validation: <br>
    
 This user story will be validated when
-    -  a user can open the home page on a navigator (at the moment, in local)
-    -  a user will be able to see every element of the page
-    -  a user will be able to click on every clickable element of the page
-    -  a user will be able to find joinable games
-    -  a user will see the differents tab of the menu
+    -  a user can open the home page on a navigator (at the moment, in local) <br>
+    -  a user will be able to see every element of the page <br>
+    -  a user will be able to click on every clickable element of the page <br>
+    -  a user will be able to find joinable games <br>
+    -  a user will see the differents tab of the menu <br>
 </details>
 
 ***
