@@ -182,10 +182,10 @@ This page should contain:
 * Every game played and the ranking of these games
 
 ## Critère de validation: <br>
-- [] The user can access the history of games from anywhere on the site
-- [] The user can see his own history on the history page
-- [] The user can access to every game information, i.e. the players he played against or the ranking of the game
-- [] The user can see his win/defeat ratio aswell as the number of wins and defeats he did 
+- [ ] The user can access the history of games from anywhere on the site
+- [ ] The user can see his own history on the history page
+- [ ] The user can access to every game information, i.e. the players he played against or the ranking of the game
+- [ ] The user can see his win/defeat ratio aswell as the number of wins and defeats he did 
 </details>
 
 ***
