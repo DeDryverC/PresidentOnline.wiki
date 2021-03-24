@@ -173,10 +173,19 @@ If a user want to follow his improvement, he will be able to check his stats, th
 <summary>Détails</summary>
 <br>
 ## Description :<br>
-A user will be able to check his game history in order to check how was the last games
+Every user will be able to see his history of games whenever he wants, it will be accessible from any page of the website
 <br><br>
+This page should contain:
+* The number of games played
+* The win/defeat ratio
+* The win and defeat counts
+* Every game played and the ranking of these games
+
 ## Critère de validation: <br>
-      This user story will be validated when a user will be able to watch his history
+- [] The user can access the history of games from anywhere on the site
+- [] The user can see his own history on the history page
+- [] The user can access to every game information, i.e. the players he played against or the ranking of the game
+- [] The user can see his win/defeat ratio aswell as the number of wins and defeats he did 
 </details>
 
 ***
