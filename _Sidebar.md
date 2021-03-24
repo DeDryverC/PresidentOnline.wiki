@@ -17,6 +17,6 @@
 
 # User Stories
 
-*[US#6](https://github.com/DeDryverC/PresidentOnline/wiki/User-Story-%236---Receiving-cards-during-a-game)
+* [US#6](https://github.com/DeDryverC/PresidentOnline/wiki/User-Story-%236---Receiving-cards-during-a-game)
 
 ***
