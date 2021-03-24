@@ -167,11 +167,11 @@ If a user want to follow his improvement, he will be able to check his stats, th
 </details>
 
 ***
-### US12 - As a user, I want to be able to see the history of my games
+### US12 - As a user, I want to be able to see the history of my games [Andréas]
 
 <details>
 <summary>Détails</summary>
-<br>
+
 ## Description :<br>
 Every user will be able to see his history of games whenever he wants, it will be accessible from any page of the website
 <br><br>
