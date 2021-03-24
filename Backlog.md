@@ -206,10 +206,10 @@ In order to receive important information quickly, you would need a mailbox, to 
 
 
 
-### US14 - As a admin, I would like to have administration tools on the accounts of the members of the site.
+### US14 - As a admin, I would like to have administration tools on the accounts of the members of the site. [Cédric]
 <details>
 <summary>Details</summary>
-<br>
+<br><br>
 
 US13.1 - As a admin, I would like to have the option to delete a member's account in order to remove malicious people.
 
@@ -218,6 +218,8 @@ US13.2 - As a admin, I would like to be able to see all the games that are in pr
 US13.3 - As a admin, I would like to be able to enter invisible games, in order to punish dangerous or prohibited behavior.
 
 US13.4 - As a admin, I would like to have the possibility to see the history of the whole site, in order to better detect problems.
+
+
 </details>
 
 ***
