@@ -91,12 +91,33 @@ This user story will be validated when a user can join other players by using th
 ### US6 - As a user, I want to receive cards to play the game
 <details>
 <summary>Détails</summary>
+
+### Developer 
+CRUZ Gabrielle
+
+### Description :<br>
+A user need cards in order to play "President". Receiving cards is the first step to any card game, or else we wouldn't have anything to play with. So how can players receive cards at the start of every game/round? There are a few things we need in order to complete this user story:
+- [ ] Generate a deck of cards.
+- [ ] Shuffle the generated deck of cards.
+- [ ] Distribute the cards to the players in the game at the start of every round.
+
+> 6.1 - Generate a deck of cards.
+
+Every game, the computer generates a new deck of cards for the players in their respective lobbies.
+
+> 6.2 - Shuffle the generated deck of cards.
+
+At the start of every round, the computer shuffles the newly generated deck a few times.
+
+> 6.3 - Distribute the cards to the players in the game at the start of every round.
+
+At the start of each round, the computer will distribute the randomized cards to the different players in the lobby.
+
 <br>
-## Description :<br>
-A user need cards to play "President". At the start of each round, the computer will distribute cards randomly to the differents players
-<br><br>
-## Critère de validation: <br>
-      This user story will be validated when a user will receive cards at the start of the game
+
+### Validation Criteria: <br>
+This user story will only be valid once the computer is able to generate, shuffle, and distribute a fresh deck of cards to the players in their game lobbies.
+
 </details>
 
 ***
