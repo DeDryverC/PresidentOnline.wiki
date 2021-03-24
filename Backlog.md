@@ -88,7 +88,7 @@ This user story will be validated when a user can join other players by using th
 
 ***
 
-### US6 - As a user, I want to receive cards to play the game
+### US6 - As a user, I want to receive cards to play the game [Gabrielle]
 <details>
 <summary>Détails</summary>
 
