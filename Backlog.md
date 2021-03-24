@@ -6,7 +6,7 @@
 ### <u>Different user stories</u>
 
 
-### US1 - As a user, I would like to have access to the home page of the website. <br>
+### US1 - As a user, I would like to have access to the home page of the website. [Florian] <br>
 This homepage is the main page of our website, it will be the page that a user use when he want to play a game, want to create a profile, see the stats of his profile or want to know the rules of our game
 
 <details>
