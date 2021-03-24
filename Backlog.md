@@ -13,8 +13,22 @@
 <br>
 ## Description :<br>
 A user can be able to have access to a simple home page with any navigator<br><br>
+
+This page should contain : 
+- The title of the game <br>
+- An account section with a log in button and a sign in button <br>
+- A create game button in order to find a game <br>
+- A column "Menu" with some categories like "How to play" , "rules", etc.. <br>
+- A menu for solo players who just want to find a game with other players <br>
+
 ## Critère de validation: <br>
-    This user story will be validated when a user can open the home page on a navigator (at the moment, in local)
+   
+This user story will be validated when
+    -  a user can open the home page on a navigator (at the moment, in local)
+    -  a user will be able to see every element of the page
+    -  a user will be able to click on every clickable element of the page
+    -  a user will be able to find joinable games
+    -  a user will see the differents tab of the menu
 </details>
 
 ***
