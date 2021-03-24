@@ -219,6 +219,10 @@ US13.3 - As a admin, I would like to be able to enter invisible games, in order 
 
 US13.4 - As a admin, I would like to have the possibility to see the history of the whole site, in order to better detect problems.
 
+## Description : 
+
+The administrator (or moderator) can have administration tools that will allow them to sanction malicious players
+
 ## Critère de validation: <br>
 - [ ] Admin can mute, ban
 - [ ] Admin can delete account
