@@ -1,3 +1,6 @@
 # Link to website : 
 * [reactnative.dev/docs/colors](https://reactnative.dev/docs/colors)
 * [react-bootstrap.netlify.app](https://react-bootstrap.netlify.app)
+* [ncoughlin.com](https://ncoughlin.com)
+* [getbootstrap.com/docs/4.0/](https://getbootstrap.com/docs/4.0/)
+* [living-sun.com/fr/reactjs](https://living-sun.com/fr/reactjs)
