@@ -47,7 +47,7 @@ A user can be able to play on the website without creating an account, he will h
 
 ***
 
-### US3 - As a user, I would like to be able to find a game in order to play
+### US3 - As a user, I would like to be able to find a game in order to play [Gabrielle]
 <details>
 <summary>Détails</summary>
 <br>
@@ -60,7 +60,7 @@ A user can be able to play on the website without creating an account, he will h
 
 ***
 
-### US4 - As a user, I would like to join a game with a code in order to play with some friends
+### US4 - As a user, I would like to join a game with a code in order to play with some friends [Gabrielle]
 <details>
 <summary>Détails</summary>
 <br>
@@ -75,15 +75,20 @@ This user story will be validated when a user can join other players by using th
 
 ***
 
-### US5 - As a user, I would like to create a game to invite my friends to play with me
+### US5 - As a user, I would like to create a game to invite my friends to play with me [Gabrielle]
 <details>
-<summary>Détails</summary>
+<summary>Details</summary>
 <br>
 ## Description :<br>
- In case of a user want to play with his friends, he will be able to create a lobby, and invite his friends with a code
-<br><br>
-## Critère de validation: <br>
-      This user story will be validated when a random user will be able to create a game and invit his friends
+ If a user wants to play President with his friends, he can create and enter a new game lobby. When creating a new lobby, a window will pop up to confirm the lobby name and its visibility settings - whether private or public. Once the user has confirmed the creation of the game room, they will now enter inside. If the room visibility is set to private, a randomly generated code will appear inside the lobby, acting as the invite code.
+
+<br><br>## Critère de validation: <br>
+This user story will be validated when:
+- A random user can click on the create room button and a window pops up.
+- The user can type in the name and set room visibility.
+- The user can enter the room he created, becoming the host.
+- As the host, if the room is private, he can invite people using the randomly generated code.
+
 </details>
 
 ***
