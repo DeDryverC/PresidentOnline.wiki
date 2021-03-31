@@ -47,7 +47,7 @@ A user can be able to play on the website without creating an account, he will h
 
 ***
 
-### US3 - As a user, I would like to be able to find a game in order to play [Gabrielle]
+### US3 - As a user, I would like to be able to find a game in order to play 
 <details>
 <summary>Détails</summary>
 <br>
@@ -60,7 +60,7 @@ A user can be able to play on the website without creating an account, he will h
 
 ***
 
-### US4 - As a user, I would like to join a game with a code in order to play with some friends [Gabrielle]
+### US4 - As a user, I would like to join a game with a code in order to play with some friends 
 <details>
 <summary>Détails</summary>
 <br>
@@ -93,7 +93,7 @@ This user story will be validated when:
 
 ***
 
-### US6 - As a user, I want to receive cards to play the game [Gabrielle]
+### US6 - As a user, I want to receive cards to play the game
 <details>
 <summary>Détails</summary>
 
