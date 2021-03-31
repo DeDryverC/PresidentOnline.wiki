@@ -6,7 +6,7 @@
 ### <u>Different user stories</u>
 
 
-### US1 - As a user, I would like to have access to the home page of the website. [Florian] <br>
+### US1 - As a user, I would like to have access to the home page of the website. <br>
 This homepage is the main page of our website, it will be the page that a user use when he want to play a game, want to create a profile, see the stats of his profile or want to know the rules of our game
 
 <details>
@@ -141,7 +141,7 @@ In order to play correctly, a user will need to choose a card to play every roun
 ***
 
 
-### US8 - As a user, I want to be able to sign in on the website in order to have an account
+### US8 - As a user, I want to be able to sign in on the website in order to have an account [Florian]
 
 <details>
 <summary>Détails</summary>
@@ -181,7 +181,7 @@ A user will have to complete a form with his informations. When it's done, he wi
 
 ***
 
-### US11 - As a user, I want to view my statistics so I can see how I’ve improved
+### US11 - As a user, I want to view my statistics so I can see how I’ve improved 
 <details>
 <summary>Détails</summary>
 <br>
