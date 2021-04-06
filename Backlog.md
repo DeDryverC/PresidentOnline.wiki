@@ -235,10 +235,11 @@ This User Story will only be validated when the following conditions are met:
 When a user will be connected to his account he will be able to access his history and all the informations contained in it
 <br><br>
 The user will access to a page containing:
-* The number of games played
-* The win/defeat ratio
-* The win and defeat counts
-* Every game played and the ranking of these games
+* As a user I want to see the number of games I played
+* As a user I want to see my Win/Defeat ratio
+* As a user I want to see my win and defeat counts next to my win/defeat ratio
+* As a user I want to be able to see an history of all games played
+* As a user I want to be able to click on every game of the history to see a summary of the game, the summary will contains the name of the other players and their rank in the game.
 
 ## Validation Criteria: <br>
 This User Story will be considered validated when
@@ -246,8 +247,15 @@ This User Story will be considered validated when
 - [ ] The user will be able to see his own history on the history page
 - [ ] The user will be able to access to every game information, i.e. the players he played against or the ranking of the game
 - [ ] The user will be able to see his win/defeat ratio aswell as the number of wins and defeats he did 
-</details>
 
+
+## Links with other user stories
+US 11 - As a user I want to view my statistics so I can see how I've improved: Those user stories are linked because they are based on a request to the database.
+
+## Model
+
+
+</details>
 ***
 
 ### US13 - As a user, I want to be able to have a mailbox, in order to recieve all important informations directly in the home page to see them quickly.
