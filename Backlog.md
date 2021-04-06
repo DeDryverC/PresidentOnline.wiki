@@ -201,7 +201,7 @@ If a user want to follow his improvement, he will be able to check his stats, th
 ## Description :<br>
 When a user will be connected to his account he will be able to access his history and all the informations contained in it
 <br><br>
-This page should contain:
+The user will access to a page containing:
 * The number of games played
 * The win/defeat ratio
 * The win and defeat counts
