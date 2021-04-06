@@ -11,4 +11,4 @@ Frontend comparison :
 * [esokia.com](https://esokia.com/fr/blog/comparatif-angular-reactjs-vuejs)
 * [ionos.fr](https://www.ionos.fr/digitalguide/sites-internet/developpement-web/frameworks-et-bibliotheques-javascript-populaires/)
 * [blog.dyma.fr](https://blog.dyma.fr/quel-framework-choisir-en-2020-angular-vue-js-ou-react/)
-* [youmightnotneedjquery.com](http://youmightnotneedjquery.com)
+* [youmightnotneedjquery.com](http://youmightnotneedjquery.com) /!\ CW :: HTTP =/= **<del><strike>HTTPS</strike></del>**
