@@ -9,3 +9,4 @@
 
 Frontend comparison :
 * [esokia.com](https://esokia.com/fr/blog/comparatif-angular-reactjs-vuejs)
+* [ionos.fr](https://www.ionos.fr/digitalguide/sites-internet/developpement-web/frameworks-et-bibliotheques-javascript-populaires/)
