@@ -181,15 +181,48 @@ A user will have to complete a form with his informations. When it's done, he wi
 
 ***
 
-### US11 - As a user, I want to view my statistics so I can see how I’ve improved 
+### US11 - As a user, I want to view my statistics so I can see how I’ve improved [Gabrielle]
 <details>
 <summary>Détails</summary>
 <br>
 ## Description :<br>
-If a user want to follow his improvement, he will be able to check his stats, the stats will contain the win rate and "other stats"
+Statistics in a game is important, as it shows a summary/overview of all the games a user has played since joining. 
+If the player does not have an account (i.e. they are just a guest), they cannot access their statistics.
+
+The user can view the following statistics in their profile:
+- Username
+- Their current level
+- Total number of games played
+- Wins
+- Win Ratio (wins/games played)
+- Average points per game
+
+Username: this is the user's display/profile name
+
+Current Level: this is the user's current level, acquired through an experience points level system
+
+Total number of games: This is the number of games the user has officially played in their account
+
+Wins: This is the number of games the user has won in their account
+
+Win Ratio: This is the calculated ratio of user wins vs games played
+
+Average points per game: at the end of each game, the system will display a ratio of cumulative points the user has gained for each game vs the number of games they have played
+
+**!!! IMPORTANT NOTE !!!**
+
+The user statistics can only be viewed inside an official account, not as a guest. If the player is only a guest, he cannot have statistics.
 <br><br>
 ## Critère de validation: <br>
-      This user story will be validated when a user will be able to watch his statistics
+This User Story will only be validated when the following conditions are met:
+- Ensure that only players that have already registered can view their game statistics.
+- The user can view the statistics section of their profile.
+- The user can view their username in that section.
+- The user can view their current game level.
+- The user can view the total number of games they have played in their account.
+- The user can view the total number of wins they have in their account.
+- The user can view their wins to games played ratio.
+- The user can view the average number of points they get for every game.
 </details>
 
 ***
