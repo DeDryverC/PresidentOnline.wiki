@@ -34,14 +34,32 @@ It is a component oriented JS framework which is used to make very interactive w
 * Problems with migrations from old to newer versions
 * The syntax of the first version of Angular is very complex
 
+### Used by : 
+
+* Google
+* Wix
+
 ## Vue.js : 
 
 It is also a JS framework which allows to create very adaptable user interfaces and to create complex singles-pages.
 
 ### ![+](https://nsa40.casimages.com/img/2021/04/06/mini_210406041626958919.png) **Advantages** : 
 
+* Similar with Angular, example with the management of HTML blocks and optimization of components.
+* Detailed documentation,
+* Small size and keep its speed and flexibility to achieve best performance,
 
 ### ![-](https://nsa40.casimages.com/img/2021/04/06/mini_210406041626900970.png) **Disadvantages** :
 
+* A lack of ressources,
+* In some documentations, the elements are written in Chinese although this tends to be translated completely into English.
+
+### Used by : 
+
+* GitLab
+* Alibaba
+
 # Our technological choice for the frontend :
+
+
 
