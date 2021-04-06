@@ -6,3 +6,6 @@
 * [living-sun.com/fr/reactjs](https://living-sun.com/fr/reactjs)
 * [w3schools.com/react/](https://www.w3schools.com/react/)
 * [stackoverflow.com](https://stackoverflow.com)
+
+Frontend comparison :
+* [esokia.com](https://esokia.com/fr/blog/comparatif-angular-reactjs-vuejs)
