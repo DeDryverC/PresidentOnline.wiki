@@ -253,7 +253,7 @@ This User Story will be considered validated when
 US 11 - As a user I want to view my statistics so I can see how I've improved: Those user stories are linked because they are based on a request to the database.
 
 ## Model
-
+![history model](http://image.noelshack.com/fichiers/2021/14/2/1617722081-maquette-historique.png)
 
 </details>
 ***
