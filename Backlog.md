@@ -239,7 +239,7 @@ The user will access to a page containing:
 * As a user I want to see my Win/Defeat ratio
 * As a user I want to see my win and defeat counts next to my win/defeat ratio
 * As a user I want to be able to see an history of all games played
-* As a user I want to be able to click on every game of the history to see a summary of the game, the summary will contains the name of the other players and their rank in the game.
+* As a user I want to be able to click on every game of the history to see a summary of the game, the summary will contains the name of the other players and their rank in the game, aswell as the date of the game.
 
 ## Validation Criteria: <br>
 This User Story will be considered validated when
