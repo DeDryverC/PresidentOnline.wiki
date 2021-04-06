@@ -3,9 +3,9 @@
 
 
 # Rapports
-R1. [Description](https://github.com/DeDryverC/PresidentOnline/wiki/Description)
-R2. [Backlog](https://github.com/DeDryverC/PresidentOnline/wiki/Backlog)
-R3. [Technology-Choices-Report](https://github.com/DeDryverC/PresidentOnline/wiki/Technology-Choices-Report)
+* R1. [Description](https://github.com/DeDryverC/PresidentOnline/wiki/Description)
+* R2. [Backlog](https://github.com/DeDryverC/PresidentOnline/wiki/Backlog)
+* R3. [Technology-Choices-Report](https://github.com/DeDryverC/PresidentOnline/wiki/Technology-Choices-Report)
 4. [File Tree Report](https://github.com/DeDryverC/PresidentOnline/wiki/File-Tree-Report)
 5. [Workflow Git](https://github.com/DeDryverC/PresidentOnline/wiki/Workflow-Git)
 6. [How's it going ?](https://github.com/DeDryverC/PresidentOnline/wiki/Rapport-coaching-5)
