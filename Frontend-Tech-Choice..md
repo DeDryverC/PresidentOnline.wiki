@@ -59,6 +59,21 @@ It is also a JS framework which allows to create very adaptable user interfaces 
 * GitLab
 * Alibaba
 
+## Jquery : 
+
+###
+
+* Ajax support,
+* Popular,
+* Large library,
+* Easy to use,
+* Many plugins.
+
+###
+* Can be really slow,
+* Aimed at creating a "spaghetti code"
+* Due to new JavaScript functions, it has become partially redundant.
+ 
 # Our technological choice for the frontend :
 
 
