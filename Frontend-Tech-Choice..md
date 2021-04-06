@@ -60,6 +60,7 @@ It is also a JS framework which allows to create very adaptable user interfaces 
 * Alibaba
 
 ## Jquery : 
+JQuery is mainly used as a convenient interface for DOM and offers various functions: CSS3 selectors make it easy to select and manipulate website elements
 
 ###
 
