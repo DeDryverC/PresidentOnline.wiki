@@ -12,3 +12,9 @@ Frontend comparison :
 * [ionos.fr](https://www.ionos.fr/digitalguide/sites-internet/developpement-web/frameworks-et-bibliotheques-javascript-populaires/)
 * [blog.dyma.fr](https://blog.dyma.fr/quel-framework-choisir-en-2020-angular-vue-js-ou-react/)
 * [youmightnotneedjquery.com](http://youmightnotneedjquery.com) /!\ CW :: HTTP =/= **<del><strike>HTTPS</strike></del>**
+
+Backend doc :
+* [medium.com](https://medium.com/@maison.moa/setting-up-an-express-backend-server-for-create-react-app-bc7620b20a61)
+* [expressjs.com](https://expressjs.com/en/guide/routing.html)
+* [mysql tutorial](https://www.youtube.com/watch?v=chezeWdTHbo&t=440s)
+* [node.js tutorials](https://youtube.com/playlist?list=PLjwdMgw5TTLV7VsXd9NOeq39soYXORezN)
