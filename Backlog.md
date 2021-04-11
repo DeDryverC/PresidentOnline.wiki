@@ -75,8 +75,7 @@ This user story will be validated when a user can join other players by using th
 
 ***
 
-### US5 - As a user, I would like to create a game to invite my friends to play with me [Gabrielle]
-<details>
+### US5 - As a user, I would like to create a game to invite my friends to play with me
 <summary>Details</summary>
 <br>
 ## Description :<br>
@@ -127,7 +126,7 @@ This user story will only be valid once the computer is able to generate, shuffl
 
 ***
 
-### US7 - As a user, I want to be able to pick the card I want to play and use it on the board, or pass
+### US7 - As a user, I want to be able to pick the card I want to play and use it on the board, or pass [Cédric]
 <details>
 <summary>Details</summary>
 <br>
@@ -141,7 +140,7 @@ In order to play correctly, a user will need to choose a card to play every roun
 ***
 
 
-### US8 - As a user, I want to be able to sign in on the website in order to have an account [Florian]
+### US8 - As a user, I want to be able to sign in on the website in order to have an account.
 
 <details>
 <summary>Détails</summary>
@@ -274,7 +273,7 @@ In order to receive important information quickly, you would need a mailbox, to 
 
 
 
-### US14 - As a admin, I would like to have administration tools on the accounts of the members of the site. [Cédric]
+### US14 - As a admin, I would like to have administration tools on the accounts of the members of the site. [Florian]
 <details>
 <summary>Details</summary>
 <br><br>
