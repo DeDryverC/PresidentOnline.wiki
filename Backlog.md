@@ -131,7 +131,8 @@ This user story will only be valid once the computer is able to generate, shuffl
 <details>
 <summary>Details</summary>
 <br>
-## Description :<br>
+## Description: 
+
 
 The idea would be to have buttons to choose the action you want to do with your cards (obviously visible). 
 The cards would be in the middle at the bottom of the window, and the choice buttons would be on each side, the "pass" button on the left side, with if possible an arrow sign like [this](https://img2.freepng.fr/20180417/ewe/kisspng-computer-icons-arrow-symbol-play-button-5ad5bee43c01f1.8835812015239574762458.jpg)
@@ -143,7 +144,7 @@ Here is a diagram of how "draw, pass or play" works.
 If possible put a timer on the right of the 1m30 window, and if the player does not finish his turn within this allotted time, he will automatically skip his turn. The cards of other players will be displayed on the screen according to their order of passage according to the player, user (will be different on each screen).
 <br><br>
 ## Critère de validation: <br>
-      This user story will be validated when a user will be able to :
+This user story will be validated when a user will be able to :
 * select a card
 * When the card is hover, it will be displayed larger.
 * Click on the button pass, and skip his turn.
