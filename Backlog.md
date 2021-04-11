@@ -76,6 +76,7 @@ This user story will be validated when a user can join other players by using th
 ***
 
 ### US5 - As a user, I would like to create a game to invite my friends to play with me
+<details>
 <summary>Details</summary>
 <br>
 ## Description :<br>
