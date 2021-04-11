@@ -132,10 +132,27 @@ This user story will only be valid once the computer is able to generate, shuffl
 <summary>Details</summary>
 <br>
 ## Description :<br>
-In order to play correctly, a user will need to choose a card to play every round. He will choose it with the click of his mouse
+
+The idea would be to have buttons to choose the action you want to do with your cards (obviously visible). 
+The cards would be in the middle at the bottom of the window, and the choice buttons would be on each side, the "pass" button on the left side, with if possible an arrow sign like [this](https://img2.freepng.fr/20180417/ewe/kisspng-computer-icons-arrow-symbol-play-button-5ad5bee43c01f1.8835812015239574762458.jpg)
+
+To the right of the cards, we will have a "draw" button which will allow the player to draw a card. 
+To use the cards, if possible as soon as the player hovers his cursor over a card, it is displayed larger and a "use" button will be displayed if he can use the card (according to the rules of the game). 
+Here is a diagram of how "draw, pass or play" works. 
+
+If possible put a timer on the right of the 1m30 window, and if the player does not finish his turn within this allotted time, he will automatically skip his turn. The cards of other players will be displayed on the screen according to their order of passage according to the player, user (will be different on each screen).
 <br><br>
 ## Critère de validation: <br>
-      This user story will be validated when a user will be able to select a card
+      This user story will be validated when a user will be able to :
+* select a card
+* When the card is hover, it will be displayed larger.
+* Click on the button pass, and skip his turn.
+* Click on draw and draw a card.
+* Use a card and this card go to the card stack in the middle.
+* Or cannot use a card that cannot be played with. (respect the rules)
+* To see the hidden face cards of other players
+* Have a timer that skips the turn as soon as it has finished counting down.
+
 </details>
 
 ***
