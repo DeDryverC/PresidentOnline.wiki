@@ -207,7 +207,7 @@ A user will have to complete a form with his informations. When it's done, he wi
 Statistics in a game is important, as it shows a summary/overview of all the games a user has played since joining. 
 If the player does not have an account (i.e. they are just a guest), they cannot access their statistics.
 
-The user can view the following statistics in their profile:
+Whenever a user views their profile page, they will be able to see a window with the following statistics:
 - Username
 - Their current level
 - Total number of games played
@@ -226,6 +226,9 @@ Wins: This is the number of games the user has won in their account
 Win Ratio: This is the calculated ratio of user wins vs games played
 
 Average points per game: at the end of each game, the system will display a ratio of cumulative points the user has gained for each game vs the number of games they have played
+
+***
+The user's statistics update after every game they play, except for their username. They can modify/change their username separately with an edit button.
 
 **!!! IMPORTANT NOTE !!!**
 
