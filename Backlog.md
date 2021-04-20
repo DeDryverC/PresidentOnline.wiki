@@ -234,6 +234,9 @@ The user's statistics update after every game they play, except for their userna
 
 The user statistics can only be viewed inside an official account, not as a guest. If the player is only a guest, he cannot have statistics.
 <br><br>
+
+### User Profile Page accessible if and when the user is logged in
+![If it works](https://cdn.discordapp.com/attachments/806171418436829234/834081602115993610/maquette_profile.png)
 ## Critère de validation: <br>
 This User Story will only be validated when the following conditions are met:
 - Ensure that only players that have already registered can view their game statistics.
