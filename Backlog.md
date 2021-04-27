@@ -304,7 +304,7 @@ In order to receive important information quickly, you would need a mailbox, to 
 ### US14 - As a admin, I would like to have administration tools on the accounts of the members of the site. [Florian]
 <details>
 <summary>Details</summary>
-<br><br>
+
 
 * US13.1 - As a admin, I would like to have the option to delete a member's account in order to remove malicious people.
 
@@ -319,10 +319,11 @@ In order to receive important information quickly, you would need a mailbox, to 
 The administrator (or moderator) can have administration tools that will allow them to sanction malicious players
 
 ## Critère de validation: <br>
-* Admin can mute, ban
-* Admin can delete account
-* Admin can join a game
-* Admin can see the log of the whole site and use administration tools
+* Admin can mute, ban any player
+* Admin can delete account of every player
+* Admin can join any game
+* Admin can see the log of the whole site
+* Admin can use administration tools
 
 </details>
 
