@@ -16,10 +16,10 @@
 
 
 ### Used by : 
-*Linkedin
-*Uber
-*PayPal
-*Ebay
+* Linkedin
+* Uber
+* PayPal
+* Ebay
 
 
 ## Django : 
