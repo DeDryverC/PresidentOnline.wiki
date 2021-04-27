@@ -11,7 +11,8 @@ This homepage is the main page of our website, it will be the page that a user u
 
 <details>
 <summary>Détails</summary>
-<br>
+
+
 ## Description: <br>
 A user can be able to have access to a simple home page with any navigator<br><br>
 
