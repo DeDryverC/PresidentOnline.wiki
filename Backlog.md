@@ -316,12 +316,14 @@ In order to receive important information quickly, you would need a mailbox, to 
 
 ## Description : 
 
-The administrator (or moderator) can have administration tools that will allow them to sanction malicious players
+The administrator (or moderator) can have administration tools that will allow them to sanction malicious players. If they are disrespectfull, these players need sanctions. For exemple, they will be muted for some hours, or days. Or they can be banned for the game for one day, more days or forever, depend of the reason of the ban.
+He will be able to manage games, or delete them if they are some problems
 
 ## Critère de validation: <br>
 * Admin can mute, ban any player
 * Admin can delete account of every player
 * Admin can join any game
+* Admin can delete any game
 * Admin can see the log of the whole site
 * Admin can use administration tools
 
