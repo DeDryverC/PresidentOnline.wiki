@@ -6,17 +6,17 @@
 ### <u>Different user stories</u>
 
 
-### US1 - As a user, I would like to have access to the home page of the website. <br>
+## US1 - As a user, I would like to have access to the home page of the website. <br>
 This homepage is the main page of our website, it will be the page that a user use when he want to play a game, want to create a profile, see the stats of his profile or want to know the rules of our game
 
 <details>
 <summary>Détails</summary>
 
 
-## Description: <br>
+### Description: <br>
 A user can be able to have access to a simple home page with any navigator<br><br>
 
-## Critère de validation: <br>
+### Critère de validation: <br>
    
 This user story will be validated when :
 -  A user can open the home page on a navigator (at the moment, in local) <br>
@@ -27,15 +27,15 @@ This user story will be validated when :
 
 ***
 
-### US2 - As a user, I would like to be able to play as a guest without creating an account
+## US2 - As a user, I would like to be able to play as a guest without creating an account
 
 <details>
 <summary>Détails</summary>
 
-## Description :<br>
+### Description :<br>
 A user can be able to play on the website without creating an account, he will have a temporary account as a guest
-## Validation : 
-### This user story will be validated when a user can : 
+### Validation : 
+This user story will be validated when a user can : 
 * A user will be able to create a game without identification
 * A user will be able to join a game without identification
 * A user will be able to join a game with a code in ordre to join a game with friends
@@ -44,14 +44,14 @@ A user can be able to play on the website without creating an account, he will h
 
 ***
 
-### US3 - As a user, I would like to create a game to invite my friends to play with me
+## US3 - As a user, I would like to create a game to invite my friends to play with me
 <details>
 <summary>Details</summary>
 
-## Description :<br>
+### Description :<br>
  If a user wants to play President with his friends, he can create and enter a new game lobby. When creating a new lobby, a window will pop up to confirm the lobby name and its visibility settings - whether private or public. Once the user has confirmed the creation of the game room, they will now enter inside. If the room visibility is set to private, a randomly generated code will appear inside the lobby, acting as the invite code.
 
-## Critère de validation: <br>
+### Critère de validation: <br>
 This user story will be validated when:
 - A random user can click on the create room button and a window pops up.
 - The user can type in the name and set room visibility.
@@ -62,31 +62,36 @@ This user story will be validated when:
 
 ***
 
-### US4 - As a user, I would like to join a game with a code in order to play with some friends 
+## US4 - As a user, I would like to join a game with a code in order to play with some friends 
 <details>
 <summary>Détails</summary>
 
-## Description :<br>
+### Description :<br>
 If a user want to play with some friends, the game room will have a unique code 
 that will determine in which room the players are. If a user want to join his friends, he will just need to enter this code and press a button to 
 join the room when his friends are 
 <br><br>
-## Critère de validation :<br>
-This user story will be validated when a user can join other players by using the code of the room
+### Critère de validation :<br>
+This user story will be validated when:
+* A user has a field to enter a code to join a game
+* A user can enter the game user the code created for this game
+* A user can create a special random id let his friend connect to his room
+
+
 </details>
 
 ***
 
-### US5 - As a user, I would like to be able to find a game in order to play 
+## US5 - As a user, I would like to be able to find a game in order to play 
 <details>
 <summary>Détails</summary>
 
-## Description : <br>
+### Description : <br>
 If u play online game, you know that a user need to find a game with other players if he wants to play a game.
 So, every user will need to click on a button that will try to find 3 or more other players in order to create a game room with these players
 
-## Critère de validation: 
-### This user story is validated when a user is able to : 
+### Critère de validation: 
+This user story is validated when a user is able to : 
 * find a list of the available games
 * see differents caracteristics of the lobby
 * see how many people are in the lobby
@@ -95,7 +100,7 @@ So, every user will need to click on a button that will try to find 3 or more ot
 
 ***
 
-### US6 - As a user, I want to receive cards to play the game
+## US6 - As a user, I want to receive cards to play the game
 <details>
 <summary>Détails</summary>
 
