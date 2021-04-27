@@ -35,40 +35,11 @@ This user story will be validated when :
 ## Description :<br>
 A user can be able to play on the website without creating an account, he will have a temporary account as a guest<br><br>
 ## Critère de validation: <br>
-    This user story will be validated when a user can games as a guest user
-</details>
-
+    This user story will be validated when a user can : 
+    
 ***
 
-### US3 - As a user, I would like to be able to find a game in order to play 
-<details>
-<summary>Détails</summary>
-<br>
-## Description :<br>
-      If u play online game, you know that a user need to find a game with other players if he wants to play a game. So, every user will need to click on a button that will try to find 3 or more other players in order to create a game room with these players
-<br><br>
-## Critère de validation: <br>
-      This user story is validated when a user is able to find a game 
-</details>
-
-***
-
-### US4 - As a user, I would like to join a game with a code in order to play with some friends 
-<details>
-<summary>Détails</summary>
-<br>
-## Description :<br>
-If a user want to play with some friends, the game room will have a unique code 
-that will determine in which room the players are. If a user want to join his friends, he will just need to enter this code and press a button to 
-join the room when his friends are 
-<br><br>
-## Critère de validation :<br>
-This user story will be validated when a user can join other players by using the code of the room
-</details>
-
-***
-
-### US5 - As a user, I would like to create a game to invite my friends to play with me
+### US3 - As a user, I would like to create a game to invite my friends to play with me
 <details>
 <summary>Details</summary>
 <br>
@@ -82,6 +53,34 @@ This user story will be validated when:
 - The user can enter the room he created, becoming the host.
 - As the host, if the room is private, he can invite people using the randomly generated code.
 
+</details>
+
+***
+
+### US4 - As a user, I would like to join a game with a code in order to play with some friends 
+<details>
+<summary>Détails</summary>
+
+## Description :<br>
+If a user want to play with some friends, the game room will have a unique code 
+that will determine in which room the players are. If a user want to join his friends, he will just need to enter this code and press a button to 
+join the room when his friends are 
+<br><br>
+## Critère de validation :<br>
+This user story will be validated when a user can join other players by using the code of the room
+</details>
+
+***
+
+### US5 - As a user, I would like to be able to find a game in order to play 
+<details>
+<summary>Détails</summary>
+<br>
+## Description :<br>
+      If u play online game, you know that a user need to find a game with other players if he wants to play a game. So, every user will need to click on a button that will try to find 3 or more other players in order to create a game room with these players
+<br><br>
+## Critère de validation: <br>
+      This user story is validated when a user is able to find a game 
 </details>
 
 ***
