@@ -15,13 +15,6 @@ This homepage is the main page of our website, it will be the page that a user u
 ## Description: <br>
 A user can be able to have access to a simple home page with any navigator<br><br>
 
-This page should contain : 
-- The title of the game <br>
-- An account section with a log in button and a sign in button <br>
-- A create game button in order to find a game <br>
-- A column "Menu" with some categories like "How to play" , "rules", etc.. <br>
-- A menu for solo players who just want to find a game with other players <br>
-
 ## Critère de validation: <br>
    
 This user story will be validated when :
