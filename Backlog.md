@@ -35,7 +35,7 @@ This user story will be validated when :
 ## Description :<br>
 A user can be able to play on the website without creating an account, he will have a temporary account as a guest
 ## Validation : 
-###This user story will be validated when a user can : 
+### This user story will be validated when a user can : 
 * A user will be able to create a game without identification
 * A user will be able to join a game without identification
 * A user will be able to join a game with a code in ordre to join a game with friends
