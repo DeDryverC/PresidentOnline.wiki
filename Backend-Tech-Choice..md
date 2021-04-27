@@ -1,5 +1,5 @@
 # Comparison of Backend technology choices : 
-## ReactJs : 
+## NodeJS : 
 
 
 
@@ -14,7 +14,7 @@
 ### Used by : 
 
 
-## AngularJS : 
+## Django : 
 
 
 
@@ -27,7 +27,22 @@
 ### Used by : 
 
 
-## Vue.js : 
+## Flask : 
+
+
+
+### ![+](https://nsa40.casimages.com/img/2021/04/06/mini_210406041626958919.png) **Advantages** : 
+
+
+
+### ![-](https://nsa40.casimages.com/img/2021/04/06/mini_210406041626900970.png) **Disadvantages** :
+
+
+
+
+### Used by : 
+
+## Symfony : 
 
 
 
