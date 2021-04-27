@@ -79,5 +79,5 @@
 
 # Our technological choice for the frontend :
 
-We choose NodeJS because we are doing a small website, so we don't need a backend that support a large application. Also, the language is node JS and the documentation is large.
+We choose NodeJS because we are doing a small website, so we don't need a backend that support a large application. Also, the language is Javascript and the documentation is large.
 In our application, we will use an API Rest and Node JS support it nicely.
