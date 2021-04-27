@@ -306,23 +306,23 @@ In order to receive important information quickly, you would need a mailbox, to 
 <summary>Details</summary>
 <br><br>
 
-US13.1 - As a admin, I would like to have the option to delete a member's account in order to remove malicious people.
+* US13.1 - As a admin, I would like to have the option to delete a member's account in order to remove malicious people.
 
-US13.2 - As a admin, I would like to be able to see all the games that are in progress, so that I can moderate the games.
+* US13.2 - As a admin, I would like to be able to see all the games that are in progress, so that I can moderate the games.
 
-US13.3 - As a admin, I would like to be able to enter invisible games, in order to punish dangerous or prohibited behavior.
+* US13.3 - As a admin, I would like to be able to enter invisible games, in order to punish dangerous or prohibited behavior.
 
-US13.4 - As a admin, I would like to have the possibility to see the history of the whole site, in order to better detect problems.
+* US13.4 - As a admin, I would like to have the possibility to see the history of the whole site, in order to better detect problems.
 
 ## Description : 
 
 The administrator (or moderator) can have administration tools that will allow them to sanction malicious players
 
 ## Critère de validation: <br>
-- [ ] Admin can mute, ban
-- [ ] Admin can delete account
-- [ ] Admin can join a game
-- [ ] Admin can see the log of the whole site and use administration tools
+* Admin can mute, ban
+* Admin can delete account
+* Admin can join a game
+* Admin can see the log of the whole site and use administration tools
 
 </details>
 
