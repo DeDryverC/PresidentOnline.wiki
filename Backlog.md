@@ -42,7 +42,6 @@ A user can be able to play on the website without creating an account, he will h
 * A user will be able to join a game with a code in ordre to join a game with friends
     
 </details>
-***
 
 ### US3 - As a user, I would like to create a game to invite my friends to play with me
 <details>
