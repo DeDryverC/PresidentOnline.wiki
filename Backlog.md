@@ -81,8 +81,9 @@ This user story will be validated when a user can join other players by using th
 <details>
 <summary>Détails</summary>
 
-## Description :
-      If u play online game, you know that a user need to find a game with other players if he wants to play a game. So, every user will need to click on a button that will try to find 3 or more other players in order to create a game room with these players
+## Description : <br>
+If u play online game, you know that a user need to find a game with other players if he wants to play a game.
+So, every user will need to click on a button that will try to find 3 or more other players in order to create a game room with these players
 
 ## Critère de validation: 
 ### This user story is validated when a user is able to : 
