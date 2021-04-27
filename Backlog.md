@@ -22,8 +22,7 @@ This user story will be validated when :
 -  A user can open the home page on a navigator (at the moment, in local) <br>
 -  A user will be able to see every element of the page <br>
 -  A user will be able to click on every clickable element of the page <br>
--  A user will be able to find joinable games <br>
--  A user will see the differents tab of the menu <br>
+
 </details>
 
 ***
