@@ -48,11 +48,11 @@ A user can be able to play on the website without creating an account, he will h
 ### US3 - As a user, I would like to create a game to invite my friends to play with me
 <details>
 <summary>Details</summary>
-<br>
+
 ## Description :<br>
  If a user wants to play President with his friends, he can create and enter a new game lobby. When creating a new lobby, a window will pop up to confirm the lobby name and its visibility settings - whether private or public. Once the user has confirmed the creation of the game room, they will now enter inside. If the room visibility is set to private, a randomly generated code will appear inside the lobby, acting as the invite code.
 
-<br><br>## Critère de validation: <br>
+## Critère de validation: <br>
 This user story will be validated when:
 - A random user can click on the create room button and a window pops up.
 - The user can type in the name and set room visibility.
