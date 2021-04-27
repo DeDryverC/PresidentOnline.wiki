@@ -27,11 +27,11 @@ This user story will be validated when :
 
 ***
 
-### US2 - As a user, I would like to be able to connect as a guest without creating an account
+### US2 - As a user, I would like to be able to play as a guest without creating an account
 
 <details>
 <summary>Détails</summary>
-<br>
+
 ## Description :<br>
 A user can be able to play on the website without creating an account, he will have a temporary account as a guest<br><br>
 ## Critère de validation: <br>
