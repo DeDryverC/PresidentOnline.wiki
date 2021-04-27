@@ -43,6 +43,8 @@ A user can be able to play on the website without creating an account, he will h
     
 </details>
 
+***
+
 ### US3 - As a user, I would like to create a game to invite my friends to play with me
 <details>
 <summary>Details</summary>
