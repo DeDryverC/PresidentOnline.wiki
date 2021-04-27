@@ -33,9 +33,8 @@ This user story will be validated when :
 <summary>Détails</summary>
 
 ## Description :<br>
-A user can be able to play on the website without creating an account, he will have a temporary account as a guest<br><br>
+A user can be able to play on the website without creating an account, he will have a temporary account as a guest
 ## Validation : 
-
 ###This user story will be validated when a user can : 
 * A user will be able to create a game without identification
 * A user will be able to join a game without identification
@@ -82,7 +81,7 @@ This user story will be validated when a user can join other players by using th
 <details>
 <summary>Détails</summary>
 
-## Description :<br>
+## Description :
       If u play online game, you know that a user need to find a game with other players if he wants to play a game. So, every user will need to click on a button that will try to find 3 or more other players in order to create a game room with these players
 
 ## Critère de validation: 
