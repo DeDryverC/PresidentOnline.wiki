@@ -34,7 +34,7 @@ This user story will be validated when :
 
 ## Description :<br>
 A user can be able to play on the website without creating an account, he will have a temporary account as a guest<br><br>
-## Validation : <br>
+## Validation : 
 
 ###This user story will be validated when a user can : 
 * A user will be able to create a game without identification
@@ -81,11 +81,11 @@ This user story will be validated when a user can join other players by using th
 ### US5 - As a user, I would like to be able to find a game in order to play 
 <details>
 <summary>Détails</summary>
-<br>
+
 ## Description :<br>
       If u play online game, you know that a user need to find a game with other players if he wants to play a game. So, every user will need to click on a button that will try to find 3 or more other players in order to create a game room with these players
-<br><br>
-## Critère de validation: <br>
+
+## Critère de validation: 
 ### This user story is validated when a user is able to : 
 * find a list of the available games
 * see differents caracteristics of the lobby
