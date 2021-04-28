@@ -6,6 +6,7 @@
 * [living-sun.com/fr/reactjs](https://living-sun.com/fr/reactjs)
 * [w3schools.com/react/](https://www.w3schools.com/react/)
 * [stackoverflow.com](https://stackoverflow.com)
+* [Projet pendu en react (youtube)](https://www.youtube.com/watch?v=pcG-okrr_cY)
 
 Frontend comparison :
 * [esokia.com](https://esokia.com/fr/blog/comparatif-angular-reactjs-vuejs)
