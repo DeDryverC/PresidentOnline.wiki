@@ -22,7 +22,7 @@ Backend doc :
 
 Database doc:
 * [smartfile.com](https://www.smartfile.com/blog/the-pros-and-cons-of-mysql/)
-* [keycdn.com]https://www.keycdn.com/support/sqlite-vs-mysql)
+* [keycdn.com](https://www.keycdn.com/support/sqlite-vs-mysql)
 * [datamation.com](https://www.datamation.com/storage/8-major-advantages-of-using-mysql/)
 * [trustradius.com](https://www.trustradius.com/products/postgresql/reviews?qs=pros-and-cons)
 * [virtual-dba.com](https://www.virtual-dba.com/blog/pros-and-cons-of-mongodb/)
