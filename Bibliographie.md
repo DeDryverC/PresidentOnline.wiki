@@ -28,3 +28,5 @@ Database doc:
 * [virtual-dba.com](https://www.virtual-dba.com/blog/pros-and-cons-of-mongodb/)
 * [opensource.com](https://opensource.com/article/19/1/open-source-databases#:~:text=installed%20with%20MariaDB.-,Disadvantages,be%2C%20which%20can%20be%20frustrating)
 
+Usefulls links:
+* [Card PNG](http://acbl.mybigcommerce.com/52-playing-cards/)
