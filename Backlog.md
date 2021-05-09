@@ -161,6 +161,10 @@ This user story will be validated when a user will be able to :
 * To see the hidden face cards of other players
 * Have a timer that skips the turn as soon as it has finished counting down.
 
+You need to work with backend developpers to do this task, because: 
+
+During the action of "draw", the button will have to activate a request (which the user cannot reproduce himself) to the DB in order to give it a new card, the same for playing with a card, requests for deletion of card from the user's board and adding the card to the public deck so that all players can see the user's action. However, nothing will happen if the player decides to pass, and the token is sent to the next player.
+
 </details>
 
 ***
