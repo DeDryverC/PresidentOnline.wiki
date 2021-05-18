@@ -1,30 +1,35 @@
-## Description:
-As part of the web development course in 2nd year, we were asked to make a website including a frontend - backend architecture, development techniques, and security.
+# Introduction:
+Are you an avid fan of games with a standard deck of cards? Do you like playing with people online? What if you can play a specific and relatively unknown card game with strangers? It is nice to try something new occasionally, and that is the goal of this project.
 
-We have chosen to make a site to play the president card game online. We want to develop a site that allows anyone to play president with their friends. We will use rules that we have defined on the site, because there are several ways to play president. It will be possible to create games thanks to a code in order to play with friends.
+As part of our web development course in Information Technology, our professor has asked us to create a website. However, it should be fully functioning and dynamic, complete with front and backend architecture. It must be accompanied by coding and development techniques we have learned in class, and it must be protected with security. We had no limits on what we wanted to make, so it was up to us and our imagination.
 
-The website will allow you to create an account, create tables, see the rules, personalize your account...
+For this project, we have chosen to create a platform to play the card game President (Daifugo in Japanese and Tycoon in some Western countries). Due to the current coronavirus pandemic, we have not been able to interact with our friends like before. We thought of developing this website to reconnect with them in some way. Bringing a card game that we played during lunch online would bring back the memories and emotions we felt before.
 
-In game, you will be able to play president, according to the rules of the website, as if you were among friends around a table.
-A text chat will be accessible for every user to communicate with other players
+# Client
+The client happens to be one of our close friends who regularly plays online. He prefers playing online games that only require a browser (Werewolf, Pictionary, Uno), and enjoys card games most of all. He was disappointed that he did not have the opportunity to play President online, since it was a game that he played a lot before the lockdown.
 
-We want the website to be running using React as frontend and Node.js coupled with MySQL as backend.
+Once the game becomes available, he will be able to play it whenever he wants. However, he will not be the only user, since he can invite his friends to play with him. Not only that, but anyone who also accesses and registers for the website can play with both friends and strangers.
 
-## Rules : 
+## Meeting
+We had our first meeting with our client on the 6th of February, and his requests were clear:
+-	He wants a website where he can play President with his friends.
+-	He wants to be able to talk to them while waiting for a game or during a game.
+-	If he needs to, he wants to be able to manage the registered users on the website.
+-	He wants to see his statistics to see how many games he has played and won.
+-	He has no preference on what web development tools and software we will use since he cannot use any.
+-	He would like to have regular feedbacks on the project.
 
-The rules can be found here [here](https://github.com/DeDryverC/PresidentOnline/wiki/Règles)
+# Development
+## Objectives
+To complete the website, we had a few objectives we needed to consider:
+-	We needed a functioning, dynamic, and engaging website to house all the necessary functions.
+-	We needed a functioning login and registration system to accommodate all users who will play the game on our website.
+-	We needed to create a viable API and game engine for the card game to run smoothly.
 
-## Client / User : 
+## Game Rules
+Since there are different versions of the card game President, it is important that the first iteration of our website will use the official rules of the game which can be found [here](https://github.com/DeDryverC/PresidentOnline/wiki/Règles).
 
-The client happens to be one of our close friends who likes to play regularly with his friends online has little games that only require a browser (werewolf, pictionnary, uno, ...), especially in the current context or real contacts are very limited. He enjoys card games and was disappointed that he did not have the opportunity to play President online, a game he played regularly before the crisis. <br>
-When the game is available he will play it regularly but will not be the only user, since his friends will play with him. Apart from him and his friends, any Internet user can become a user if he wishes, to play with his friends too.
-
-We had our first contact with our client the 6th of february, his requests are pretty clear, they are listed below:
-- He wants a website on which he can play the "President" with his friends online
-- He wants to be able to chat with his friends while he is playing in a room or on the home page
-- He wants to be able to manage the users if needed
-- He wants to see players statistics
-- He has no preference for the tools since he can't use any
-- He would like to have regular feedbacks of the project
-
-***
+## Software and Tools Used
+As a development team, we had several tools at our disposal, but this is what we have decided to use for our project:
+-	React coupled with Bootstrap functionalities to manage the frontend side of our website
+-	Node.js and MySQL to manage backend and database functionalities of our website
