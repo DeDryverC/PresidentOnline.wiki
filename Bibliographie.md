@@ -28,5 +28,16 @@ Database doc:
 * [virtual-dba.com](https://www.virtual-dba.com/blog/pros-and-cons-of-mongodb/)
 * [opensource.com](https://opensource.com/article/19/1/open-source-databases#:~:text=installed%20with%20MariaDB.-,Disadvantages,be%2C%20which%20can%20be%20frustrating)
 
+Socket.IO:
+* [Youtube tutorial 1](https://www.youtube.com/watch?v=ZwFA3YMfkoc&t=2364s)
+* [Youtube tutorial 2 part 1](https://www.youtube.com/watch?v=XS79S6nmaGM)
+* [Youtube tutorial 2 part 2](https://www.youtube.com/watch?v=gC0pNkf7qzU)
+* [Youtube tutorial 3](https://www.youtube.com/watch?v=tBr-PybP_9c)
+* [Comparing Class and Function Component](https://react-hookify.herokuapp.com/docs)
+* [Components and Props](https://reactjs.org/docs/components-and-props.html)
+* [Routing Solution](https://stackoverflow.com/questions/39910041/how-to-route-without-reloading-the-whole-page)
+* [Switching between Components](https://stackoverflow.com/questions/34078033/switching-between-components-in-react-js/50194220)
+
+
 Usefulls links:
 * [Card PNG](http://acbl.mybigcommerce.com/52-playing-cards/)
