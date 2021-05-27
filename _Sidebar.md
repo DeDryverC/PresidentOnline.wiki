@@ -17,7 +17,7 @@
 * R12. [Workflow Git](https://github.com/DeDryverC/PresidentOnline/wiki/Workflow-Git)
 * R13. [Unit, integration and end to end tests]
 * R14. [Security aspects and analysis]
-* R15. []
+* R15. [Additional Information]
 * R16. [Bibliography](https://github.com/DeDryverC/PresidentOnline/wiki/Bibliographie)
 * R17. []
 * R18. []
