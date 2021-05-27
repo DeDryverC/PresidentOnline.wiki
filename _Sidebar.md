@@ -19,7 +19,7 @@
 * R14. [Security aspects and analysis]
 * R15. [Additional Information]
 * R16. [Bibliography](https://github.com/DeDryverC/PresidentOnline/wiki/Bibliographie)
-* R17. [Customer interactions]
+* R17. [Customer interactions](https://github.com/DeDryverC/PresidentOnline/wiki/Customer-interactions)
 * R18. []
 * R19. []
 * R20. [Group work summary]
