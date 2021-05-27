@@ -14,3 +14,6 @@ We had our first meeting with our client on the 6th of February, and his request
 -	He would like to have regular feedbacks on the project.
 
 **Second meeting :** We had another meeting with our client on the 20th of May. He was happy to see some features working like creating and joining lobbies, he was also happy about what the games would look like, and he didn't want any changes about the website design. He is impatient to be able to play and he said that if it was about to take too long it does not matter if some features like personnal mailbox or different game rules where not implemented for now.
+
+<br/>
+With hindsight it would have been better to have more meetings with our client but he is just wanted to play President Online, no matter the design, so it gave us freedom to do it in our way.
