@@ -2,6 +2,7 @@
 
 GDPR (General Data Protection Regulation) appears in 2018. It will impact every business that use personnal data of the European citizens.
 In case right here, it impact our website.
+
 Their goal is to protect user's personnal data as much as possible
 
 Some type of personnal Data is for example : 
