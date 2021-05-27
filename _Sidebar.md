@@ -5,13 +5,29 @@
 # Rapports
 * R1. [Description](https://github.com/DeDryverC/PresidentOnline/wiki/Description)
 * R2. [Backlog](https://github.com/DeDryverC/PresidentOnline/wiki/Backlog)
-* R3.1 [Backend Technology Choice](https://github.com/DeDryverC/PresidentOnline/wiki/Backend-Tech-Choice.)
-* R3.2 [Database Technology Choice](https://github.com/DeDryverC/PresidentOnline/wiki/Database-technology-choice-justification)
+* R3. [Backend Technology Choice](https://github.com/DeDryverC/PresidentOnline/wiki/Backend-Tech-Choice.)
 * R4. [Frontend Technology Choice](https://github.com/DeDryverC/PresidentOnline/wiki/Frontend-Tech-Choice.)
+* R5. [Présentation architecture, fonctionnement et déploiement]
+* R6. [Classes diagram]
+* R7. [Database Technology Choice](https://github.com/DeDryverC/PresidentOnline/wiki/Database-technology-choice-justification)
+* R8. [Data base diagram]
+* R9. [API rest Documentation](https://app.swaggerhub.com/apis/Andreas-Bombaert/PresidentAPI/1.0.0)
+* R10. [Installation guide]
+* R11. [All project links]
+* R12. [Workflow Git](https://github.com/DeDryverC/PresidentOnline/wiki/Workflow-Git)
+* R13. [Unit, integration and end to end tests]
+* R14. [Security aspects and analysis]
+* R15. []
+* R16. [Bibliography](https://github.com/DeDryverC/PresidentOnline/wiki/Bibliographie)
+* R17. []
+* R18. []
+* R19. []
+* R20. [Group work summary]
+
+
 4. [File Tree Report](https://github.com/DeDryverC/PresidentOnline/wiki/File-Tree-Report)
-5. [Workflow Git](https://github.com/DeDryverC/PresidentOnline/wiki/Workflow-Git)
+5. 
 6. [How's it going ?](https://github.com/DeDryverC/PresidentOnline/wiki/Rapport-coaching-5)
-* [Bibliography](https://github.com/DeDryverC/PresidentOnline/wiki/Bibliographie)
 
 # Pages utiles
 
