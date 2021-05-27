@@ -10,7 +10,7 @@
 * R5. [Architecture, working and deployment](https://github.com/DeDryverC/PresidentOnline/wiki/Architecture,-working-and-deployment)
 * R6. [Classes diagram](
 * R7. [Database Technology Choice](https://github.com/DeDryverC/PresidentOnline/wiki/Database-technology-choice-justification)
-* R8. [Data base diagram]
+* R8. [Data base diagram](https://github.com/DeDryverC/PresidentOnline/wiki/Database-Diagram)
 * R9. [API rest Documentation](https://app.swaggerhub.com/apis/Andreas-Bombaert/PresidentAPI/1.0.0)
 * R10. [Installation guide](https://github.com/DeDryverC/PresidentOnline/wiki/Installation-guide)
 * R11. [All project links](https://github.com/DeDryverC/PresidentOnline/wiki/All-links)
