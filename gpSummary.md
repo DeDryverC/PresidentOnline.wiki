@@ -6,10 +6,10 @@
 
 ## Personnal conclusion
 
-### Andreas
+### Andréas : 
 
-### Cedric
+### Cédric : 
 
-### Florian
+### Florian : 
 
-### Gabriel
+### Gabriel : 
