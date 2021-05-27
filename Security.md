@@ -8,6 +8,6 @@ This hosting service uses "Let's Encrypt" to provide free HTTPS certificates for
 
 If you want, you can bring your own certificate.
 
-Netlify also undergo every year a SOC 2 TYPE 2 test, and is conform to the GDPR rules
+### Netlify also undergo every year a SOC 2 TYPE 2 test, and is conform to the GDPR rules
 
 <img src="https://i.ibb.co/mbyfCJq/gdpr.png" alt="gdpr" border="0">
