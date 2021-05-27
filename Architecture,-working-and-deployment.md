@@ -5,5 +5,5 @@
 ### How it works
 
 ### Deployment
-1. **Web Hosting : ** The website is hosted on Netlify. It provides a free hosting for our React/NodeJs application based on the GitHub. It also provides us free https certificate
-2. **Database Hosting : ** The MySQL database is hosted on one of our VPS provided by the EPHEC. It allows us to have full control on it everytime we want.
+1. **Web Hosting :** The website is hosted on Netlify. It provides a free hosting for our React/NodeJs application based on the GitHub. It also provides us free https certificate
+2. **Database Hosting :** The MySQL database is hosted on one of our VPS provided by the EPHEC. It allows us to have full control on it everytime we want.
