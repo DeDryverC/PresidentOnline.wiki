@@ -12,7 +12,7 @@ Personnal Data is for example :
 
 If we don't respect the GDPR, we risk having a fine from approximately 20 millions
 
-This website being a part of an academic project, we don't have to follow the GDPR, because it's not a commercial or a professional project
+<b> This website being a part of an academic project, we don't have to follow the GDPR, because it's not a commercial or a professional project </b>
 
 But, if the website was, we should applicate some rules : 
 
