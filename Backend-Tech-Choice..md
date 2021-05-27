@@ -80,6 +80,6 @@
 # Our technological choice for the frontend :
 
 We choose NodeJS because for three main reasons:
-1. Having a JS backend allows us to work with socket.io, which we need for our website
-2. NodeJS works well for rest API's
-3. NodeJS can handle large amount of connections at the same time and it is very important because the game will require a lot of accesses
+1. NodeJS can handle large amount of connections at the same time and it is very important because the game will require a lot of accesses
+2. Having a JS backend allows us to work with socket.io, which we need for our website
+3. NodeJS works well for rest API's
