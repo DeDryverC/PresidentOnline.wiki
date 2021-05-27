@@ -3,4 +3,9 @@
 ## HTTPS
 
 We are currently using Netlify to host our website
-This hosting service can provide HTTPS while hosting your website
+
+This hosting service uses "Let's Encrypt" to provide free HTTPS certificates for every domain used.
+
+If you want, you can bring your own certificate.
+
+<img src="https://i.ibb.co/mbyfCJq/gdpr.png" alt="gdpr" border="0">
