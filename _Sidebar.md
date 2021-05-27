@@ -12,7 +12,7 @@
 * R7. [Database Technology Choice](https://github.com/DeDryverC/PresidentOnline/wiki/Database-technology-choice-justification)
 * R8. [Data base diagram]
 * R9. [API rest Documentation](https://app.swaggerhub.com/apis/Andreas-Bombaert/PresidentAPI/1.0.0)
-* R10. [https://github.com/DeDryverC/PresidentOnline/wiki/Installation-guide]
+* R10. [Installation guide](https://github.com/DeDryverC/PresidentOnline/wiki/Installation-guide)
 * R11. [All project links](https://github.com/DeDryverC/PresidentOnline/wiki/All-links)
 * R12. [Workflow Git](https://github.com/DeDryverC/PresidentOnline/wiki/Workflow-Git)
 * R13. [Unit, integration and end to end tests]
