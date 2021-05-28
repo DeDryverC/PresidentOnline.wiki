@@ -29,6 +29,7 @@ Database doc:
 * [opensource.com](https://opensource.com/article/19/1/open-source-databases#:~:text=installed%20with%20MariaDB.-,Disadvantages,be%2C%20which%20can%20be%20frustrating)
 
 Socket.IO:
+* [socketIO Doc](https://socket.io/docs/v4/)
 * [Youtube tutorial 1](https://www.youtube.com/watch?v=ZwFA3YMfkoc&t=2364s)
 * [Youtube tutorial 2 part 1](https://www.youtube.com/watch?v=XS79S6nmaGM)
 * [Youtube tutorial 2 part 2](https://www.youtube.com/watch?v=gC0pNkf7qzU)
