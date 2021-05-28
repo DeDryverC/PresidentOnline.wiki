@@ -8,10 +8,12 @@ This hosting service provides free HTTPS certificates for every domain used.
 
 If you want, you can use your own domain name if you have one.
 
-
+### Firebase also protect data for the GDPR
+![](http://image.noelshack.com/fichiers/2021/21/5/1622228668-image-2021-05-28-210423.png)
 ## Web security test 
 
 We used the website "https://sitecheck.sucuri.net/" in order to test the security of our website
+and it shows up that despite the fact that we have no firewall, the website is safe
 
 ## Database security
 ### Fail2ban and UFW
