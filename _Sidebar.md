@@ -7,7 +7,7 @@
 * R2. [Backlog](https://github.com/DeDryverC/PresidentOnline/wiki/Backlog)
 * R3. [Backend Technology Choice](https://github.com/DeDryverC/PresidentOnline/wiki/Backend-Tech-Choice.)
 * R4. [Frontend Technology Choice](https://github.com/DeDryverC/PresidentOnline/wiki/Frontend-Tech-Choice.)
-* R5. [Architecture, working and deployment](https://github.com/DeDryverC/PresidentOnline/wiki/Architecture,-working-and-deployment)
+* R5. [Architecture, working and deployment](https://github.com/DeDryverC/PresidentOnline/wiki/Architecture,-how-it-works-and-deployment)
 * R6. [Classes diagram](
 * R7. [Database Technology Choice](https://github.com/DeDryverC/PresidentOnline/wiki/Database-technology-choice-justification)
 * R8. [Data base diagram](https://github.com/DeDryverC/PresidentOnline/wiki/Database-Diagram)
