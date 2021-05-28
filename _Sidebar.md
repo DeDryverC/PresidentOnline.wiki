@@ -8,7 +8,7 @@
 * R3. [Backend Technology Choice](https://github.com/DeDryverC/PresidentOnline/wiki/Backend-Tech-Choice.)
 * R4. [Frontend Technology Choice](https://github.com/DeDryverC/PresidentOnline/wiki/Frontend-Tech-Choice.)
 * R5. [Architecture, working and deployment](https://github.com/DeDryverC/PresidentOnline/wiki/Architecture,-how-it-works-and-deployment)
-* R6. [Classes diagram](
+* R6. [Classes diagram](https://github.com/DeDryverC/PresidentOnline/wiki/Class-diagram)
 * R7. [Database Technology Choice](https://github.com/DeDryverC/PresidentOnline/wiki/Database-technology-choice-justification)
 * R8. [Data base diagram](https://github.com/DeDryverC/PresidentOnline/wiki/Database-Diagram)
 * R9. [API rest Documentation](https://app.swaggerhub.com/apis/Andreas-Bombaert/PresidentAPI/1.0.0)
