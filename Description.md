@@ -5,6 +5,18 @@ As part of our web development course in Information Technology, our professor h
 
 For this project, we have chosen to create a platform to play the card game President (Daifugo in Japanese and Tycoon in some Western countries). Due to the current coronavirus pandemic, we have not been able to interact with our friends like before. We thought of developing this website to reconnect with them in some way. Bringing a card game that we played during lunch online would bring back the memories and emotions we felt before.
 
+We want the player to be able to play with or without creating an account, the players will be able to create games and to join them to play a game of President.
+
+## Features
+* Creating and joining games
+* Enjoy games of President
+* See your statistics after few games
+
+# Our client
+It turns out that the client is one of our close friends who regularly plays online. He prefers to play online games that only require a browser (Werewolf, Pictionary, Uno), and he enjoys card games most of all. He was disappointed that he did not have the opportunity to play President online, since it was a game that he was playing a lot before the lockdown.
+
+When the game will become available, he will be able to play it whenever he wants. However, he will not be the only user, since he can invite his friends to play with him. Not only that, but anyone who also accesses and registers for the website can play with both friends and strangers.
+
 # Development
 ## Objectives
 To complete the website, we had a few objectives we needed to consider:
@@ -14,6 +26,10 @@ To complete the website, we had a few objectives we needed to consider:
 
 ## Game Rules
 Since there are different versions of the card game President, it is important that the first iteration of our website will use the official rules of the game which can be found [here](https://github.com/DeDryverC/PresidentOnline/wiki/Règles).
+
+## Constraints
+* The website must be secure
+* The site must be easy to use and responsive
 
 ## Software and Tools Used
 As a development team, we had several tools at our disposal, but this is what we have decided to use for our project:
