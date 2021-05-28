@@ -276,17 +276,21 @@ This User Story will only be validated when the following conditions are met:
 <summary>Détails</summary>
 
 ## Description :<br>
-When a user will be connected to his account he will be able to access his history and all the informations contained in it
+When a user will be connected to his account he will be able to access his history and to see the informations of every game played. 
 <br><br>
 The user will access to a page containing:
-* As a user I want to be able to see an history of all games played
+* As a guest user, when I want to see my statistics I can see it but when I disconnect I will not be able to see it again ever
+* As a user I want to have access to a history button on the profile page
+* As a user when I click on history button I want to be able to see an history of all games played
 * As a user I want to be able to click on every game of the history to see a summary of the game, the summary will contains the name of the other players and their rank in the game, aswell as the date of the game.
+* As a user who clicked on a game, I want to see the amount of players in that game, aswell a the position I finished and the date of the game
 
 ## Validation Criteria: <br>
 This User Story will be considered validated when
-- [ ] The user will be able to access the history of games from anywhere on the site
+- [x] The user has access to a history link while he is connected
+- [ ] The user will be able to access his history from the link in the profile page
 - [ ] The user will be able to see his own history on the history page
-- [ ] The user will be able to access to every game information, i.e. the players he played against or the ranking of the game
+- [ ] The user will be able to access to every game information: the amount of players in that game, the position I finished and the date of the game
 
 
 ## Links with other user stories
