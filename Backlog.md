@@ -18,11 +18,9 @@ This homepage is the main page of our website, it will be the page that a user u
 A user can be able to have access to a simple home page with any navigator<br><br>
 
 ### Validation Criteria: <br>
-   
-* A user can open the home page on a navigator (at the moment, in local) <br>
-* A user will be able to see every element of the page <br>
-* A user will be able to click on every clickable element of the page <br>
-
+* A user can open the home page on a navigator (at the moment, in local)
+* A user will be able to see every element of the page
+* A user will be able to click on every clickable element of the page
 * As a new user, when I access the website I want to be able to access the general conditions and privacy policy
 * As a non connected user, when I access the website I want to see the home page and be able to connect or create an account
 * As a non connected user, when I access the website I want to be able to connect as a guest
