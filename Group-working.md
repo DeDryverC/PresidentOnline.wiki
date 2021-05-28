@@ -4,6 +4,8 @@ After that we used to have a meeting twice a week to work on the project togethe
 As we said at the last coachings it was not always easy to work as a group because some of us said a few times that he would do some tasks but never finished it so we had to do it.
 
 ### Timesheet Summary
+Here is the chart of our clockify timesheet
+![](http://image.noelshack.com/fichiers/2021/21/5/1622231250-image-2021-05-28-214726.png)
 
 ### Tools
 1. For the time recording we had to use **Clockify**, which allows us to see who worked how much time on what. This tool is very useful to see what took the most time and to help to understand what was the most difficult tasks for the group
