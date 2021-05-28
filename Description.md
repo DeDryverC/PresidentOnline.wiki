@@ -1,5 +1,5 @@
 # Introduction:
-Are you an avid fan of games with a standard deck of cards? Do you like playing with people online? What if you can play a specific and relatively unknown card game with strangers? It is nice to try something new occasionally, and that is the goal of this project.
+Are you a fan of games with a standard deck of cards? Do you like playing with people online? What if you can play a specific and relatively unknown card game with strangers? It is nice to try something new occasionally, and that is the goal of this project.
 
 As part of our web development course in Information Technology, our professor has asked us to create a website. However, it should be fully functioning and dynamic, complete with front and backend architecture. It must be accompanied by coding and development techniques we have learned in class, and it must be protected with security. We had no limits on what we wanted to make, so it was up to us and our imagination.
 
