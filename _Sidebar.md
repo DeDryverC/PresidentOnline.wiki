@@ -20,7 +20,7 @@
 * R15. [Additional Information]
 * R16. [Bibliography](https://github.com/DeDryverC/PresidentOnline/wiki/Bibliographie)
 * R17. [Customer interactions](https://github.com/DeDryverC/PresidentOnline/wiki/Customer-interactions)
-* R18. [Group Working]
+* R18. [Group Working](https://github.com/DeDryverC/PresidentOnline/wiki/Group-working)
 * R19. [GDPR, intellectual property](https://github.com/DeDryverC/PresidentOnline/wiki/GDPR)
 * R20. [Group work summary](https://github.com/DeDryverC/PresidentOnline/wiki/gpSummary)
 
