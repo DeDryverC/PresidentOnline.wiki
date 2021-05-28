@@ -1,4 +1,5 @@
 ### <u>Different users</u>
+1. New users : they first have to accept cookies before
 1. Non-connected users : can either play as a guest or login to their account or create one if they do not have one yet, or create one
 1. Connected users : can either start a game, join one or disconnect from their account
 1. Admin account : this account is restricted to the devs for tests and improvement purposes
@@ -16,12 +17,16 @@ This homepage is the main page of our website, it will be the page that a user u
 ### Description: <br>
 A user can be able to have access to a simple home page with any navigator<br><br>
 
-### Critère de validation: <br>
+### Validation Criteria: <br>
    
-This user story will be validated when :
--  A user can open the home page on a navigator (at the moment, in local) <br>
--  A user will be able to see every element of the page <br>
--  A user will be able to click on every clickable element of the page <br>
+* A user can open the home page on a navigator (at the moment, in local) <br>
+* A user will be able to see every element of the page <br>
+* A user will be able to click on every clickable element of the page <br>
+
+* As a new user, when I access the website I want to be able to access the general conditions and privacy policy
+* As a non connected user, when I access the website I want to see the home page and be able to connect or create an account
+* As a non connected user, when I access the website I want to be able to connect as a guest
+* As a connected user, when I access the website I want to have access to my profile in the profile section
 
 </details>
 
@@ -34,11 +39,12 @@ This user story will be validated when :
 
 ### Description :<br>
 A user can be able to play on the website without creating an account, he will have a temporary account as a guest
-### Validation : 
-This user story will be validated when a user can : 
-* A user will be able to create a game without identification
-* A user will be able to join a game without identification
-* A user will be able to join a game with a code in ordre to join a game with friends
+### Validation Criteria: <br> 
+* As a new user I want to be able to play some games without creating an account, I want to be able to play as a guest
+* As a non-connected user, When I try to create or join a game I have to first log in as a guest to be able to play
+* As a guest user I want to be able to create a lobby to play a game with my friends
+* As a guest user I want to be able to join games by clicking on the lobbies
+* As a guest user I want to be able to join games by entering the code my friends gave me
     
 </details>
 
@@ -51,12 +57,16 @@ This user story will be validated when a user can :
 ### Description :<br>
  If a user wants to play President with his friends, he can create and enter a new game lobby. When creating a new lobby, a window will pop up to confirm the lobby name and its visibility settings - whether private or public. Once the user has confirmed the creation of the game room, they will now enter inside. If the room visibility is set to private, a randomly generated code will appear inside the lobby, acting as the invite code.
 
-### Critère de validation: <br>
-This user story will be validated when:
-- A random user can click on the create room button and a window pops up.
-- The user can type in the name and set room visibility.
-- The user can enter the room he created, becoming the host.
-- As the host, if the room is private, he can invite people using the randomly generated code.
+### Validation criteria: <br>
+* As a connected user (guest or not) when I click on the create lobby button I want to access the create lobby menu
+* As a connected user creating lobby I want to be able to put the name I want for the lobby
+* As a connected user creating lobby I want to be able to select the number of players in my game
+* As a connected user creating lobby I want to be able to set the visibility of my lobby
+* As a connected user when I click on the creation button in the lobby creation menu, I want the lobby to be displayed on my screen
+* As a connected user owner of the lobby I want to see who is in my game
+* As a connected user owner of the lobby I want to have a button to start the game
+* As a connected user owner of the lobby I want to get the code of my lobby to give it to the people I want to play with
+* As a connected user owner of the lobby, I want to be able to leave the lobby
 
 </details>
 
@@ -71,12 +81,12 @@ If a user want to play with some friends, the game room will have a unique code
 that will determine in which room the players are. If a user want to join his friends, he will just need to enter this code and press a button to 
 join the room when his friends are 
 <br><br>
-### Critère de validation :<br>
+### Validation criteria :<br>
 This user story will be validated when:
-* A user has a field to enter a code to join a game
-* A user can enter the game user the code created for this game
-* A user can create a special random id let his friend connect to his room
-
+* As a new or non connected user, when I try to join a game with a code I need to connect first to try to connect a lobby
+* As a connected user, I want to be able to type the code in a text box to join a Lobby
+* As a connected user, When I type the code and click on the enter button I want to join the Lobby
+* As a connected user in the lobby, I want to be able to disconnect the lobby
 
 </details>
 
@@ -90,12 +100,13 @@ This user story will be validated when:
 If u play online game, you know that a user need to find a game with other players if he wants to play a game.
 So, every user will need to click on a button that will try to find 3 or more other players in order to create a game room with these players
 
-### Critère de validation: 
-This user story is validated when a user is able to : 
-* find a list of the available games
-* see differents caracteristics of the lobby
-* see how many people are in the lobby
-* click on a button in order to join the lobby
+### Validation criteria : 
+* As a new or non connected user I want to see all the pending lobbies waiting for players, but when I click on it it tells me that I have to log in first 
+* As a connected user I want to see the amount of players in the lobbies
+* As a connected user, I want to see the maximum amount of players of the different lobbies
+* As a connected user, when I click on the join button, I want to be able to join the game and I want the lobby displayed on my screen
+* As a connected user, when I joined the lobby and it is displayed on my screen, I want to see every player of the lobby, and who is the owner
+* As a connected user, when I am in a lobby, I want to be able to click on a button to disconnect the lobby
 </details>
 
 ***
