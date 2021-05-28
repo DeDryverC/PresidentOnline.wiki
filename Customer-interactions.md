@@ -1,8 +1,3 @@
-# Client
-It turns out that the client is one of our close friends who regularly plays online. He prefers to play online games that only require a browser (Werewolf, Pictionary, Uno), and he enjoys card games most of all. He was disappointed that he did not have the opportunity to play President online, since it was a game that he was playing a lot before the lockdown.
-
-When the game will become available, he will be able to play it whenever he wants. However, he will not be the only user, since he can invite his friends to play with him. Not only that, but anyone who also accesses and registers for the website can play with both friends and strangers.
-
 ## Meetings
 **First meeting :**
 We had our first meeting with our client on the 6th of February, and his requests were clear:
