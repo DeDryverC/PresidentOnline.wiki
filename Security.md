@@ -22,3 +22,6 @@ We installed Fail2ban and Uncomplicated Firewall on the vps where the database s
 A backup will be done every week using MySQL Workbench at first, and we will later set an automatic backup by using scripts
 ### Permissions
 Our database is set with 2 users, the root user that will be the admin of our database and the player user, which has permissions only for actions that he could need for using our website.
+
+## Software security
+We used the last versions of ReactJS and Node.js to be sure that we have the last security patches on our application
