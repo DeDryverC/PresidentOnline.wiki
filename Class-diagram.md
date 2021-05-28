@@ -1,0 +1,1 @@
+Because we are using React we don't have classes, we just have our pages that switches and modify dynamically but we don't use object oriented language so we could not make that diagram.
