@@ -17,7 +17,7 @@
 * R12. [Workflow Git](https://github.com/DeDryverC/PresidentOnline/wiki/Workflow-Git)
 * R13. [Unit, integration and end to end tests](https://github.com/DeDryverC/PresidentOnline/wiki/Testing)
 * R14. [Security aspects and analysis](https://github.com/DeDryverC/PresidentOnline/wiki/Security)
-* R15. [Additional Information]
+* R15. [Additional Information](https://github.com/DeDryverC/PresidentOnline/wiki/Additional-information)
 * R16. [Bibliography](https://github.com/DeDryverC/PresidentOnline/wiki/Bibliographie)
 * R17. [Customer interactions](https://github.com/DeDryverC/PresidentOnline/wiki/Customer-interactions)
 * R18. [Group Working](https://github.com/DeDryverC/PresidentOnline/wiki/Group-working)
