@@ -110,3 +110,5 @@
 # Our technological choice for the frontend :
 
 We chose MySQL because it is the most used DB system at the moment, because it is easily scalable on-demand, it is designed for the Web developping and it is also high performing. To sum up it fills up all our needs for this project and it is the most adapted for it due to the great documentation about it and its data security.
+The reason we didn't chose MongoDB is because we wanted a relational database and MongoDB doesn't work that way.<br>
+We also could use MariaDB but even thought it is a fork of MySQL, the documentation for MySQL and the support of it was still better for our application.
