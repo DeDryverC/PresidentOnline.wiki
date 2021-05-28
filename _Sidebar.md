@@ -25,9 +25,6 @@
 * R20. [Group work summary](https://github.com/DeDryverC/PresidentOnline/wiki/gpSummary)
 
 
-4. [File Tree Report](https://github.com/DeDryverC/PresidentOnline/wiki/File-Tree-Report)
-6. [How's it going ?](https://github.com/DeDryverC/PresidentOnline/wiki/Rapport-coaching-5)
-
 # Pages utiles
 
 * [Rules](https://github.com/DeDryverC/PresidentOnline/wiki/Rules)
