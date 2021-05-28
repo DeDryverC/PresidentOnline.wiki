@@ -53,3 +53,5 @@ But, if the website was, we should applicate some rules :
 * https://www.privacypolicies.com/blog/gdpr-privacy-policy/
 
 * https://www.cmdsonline.com/blog/the-looking-glass/gdpr-us-websites/
+
+* https://www.gallilex.cfwb.be/document/pdf/47723_000.pdf
