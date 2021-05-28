@@ -15,7 +15,7 @@
 * R10. [Installation guide](https://github.com/DeDryverC/PresidentOnline/wiki/Installation-guide)
 * R11. [All project links](https://github.com/DeDryverC/PresidentOnline/wiki/All-links)
 * R12. [Workflow Git](https://github.com/DeDryverC/PresidentOnline/wiki/Workflow-Git)
-* R13. [Unit, integration and end to end tests]
+* R13. [Unit, integration and end to end tests](https://github.com/DeDryverC/PresidentOnline/wiki/Testing)
 * R14. [Security aspects and analysis](https://github.com/DeDryverC/PresidentOnline/wiki/Security)
 * R15. [Additional Information]
 * R16. [Bibliography](https://github.com/DeDryverC/PresidentOnline/wiki/Bibliographie)
