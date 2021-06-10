@@ -1,0 +1,1 @@
+Those summaries were sent individually.
