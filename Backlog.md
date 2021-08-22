@@ -391,3 +391,30 @@ A user will be able to check the score throughout the game in order to compare w
 
 ***
 
+
+### US18 - As a user, I want to be able to delete my own account and the datas
+
+<details>
+<summary>Détails</summary>
+<br>
+## Description :<br>
+A User will have the choice to click on a button in the Profile page, in order to delete his accout If he clicks on this button, his account and these data will be instantly deleted <br><br>
+## Critère de validation: <br>
+    This user story will be validated when a user will be able to click on a button to delete his account
+</details>
+
+
+***
+
+
+### US19 - As a user, I want to be able to choose if he want to share cookies, or not.
+
+<details>
+<summary>Détails</summary>
+<br>
+## Description :<br>
+A banner will be display on the bottom of the page, while the custommer don't accept the cookies, the banner will stay there on the whole site. The custommer have the choice to accept or not the cookies <br><br>
+## Critère de validation: <br>
+    This user story will be validated when a banner will prevent the custommers than our website is using cookies
+</details>
+
