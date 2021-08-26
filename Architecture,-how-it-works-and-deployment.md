@@ -10,7 +10,7 @@ Our backend will first fetch data from the database using the routes, which will
 The socket connections with the frontend will be done in server.js and will use several ports (5001, 5002, 5003, etc...) . 
 
 ### Deployment
-1. **Web Hosting :** The website is hosted on Netlify. It provides a free hosting for our React/NodeJs application based on the GitHub. It also provides us free https certificate.
+1. **Web Hosting :** The website is hosted on Andreas's VPS with Ngninx and NodeJs, both work together without problems but we still couldn't get the sockets working, we tried everything we found on internet to solve the problem but it never worked. We also asked for help to our teachers but we still didn't get it working.
 More information on [this page](https://github.com/DeDryverC/PresidentOnline/wiki/Security)
 
 2. **Database Hosting :** The MySQL database is hosted on one of our VPS provided by the EPHEC. It allows us to have full control on it everytime we want.
