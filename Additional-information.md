@@ -10,6 +10,7 @@ For example with tried several nginx host configurations, we tried a lot of reac
 We checked if our ports were opened with netstat and they are working well.
 We upgraded both socket.io packages, for client and server but it still didn't change anything.
 The next links are some ways that we tried but without success and unfortunately the socket.io documentation isn't very provided for this kind of situation.
+We also tried to host our website with heroku but it was changing the port we were using randomly so we were not able to use socket.io on heroku despite the fact that we changed configurations to especially use those ports.
 
 * https://serverfault.com/questions/645643/using-nginx-to-proxy-multiple-instances-of-sockets-io
 * https://stackoverflow.com/questions/29043879/socket-io-with-nginx
