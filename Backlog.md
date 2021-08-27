@@ -418,3 +418,32 @@ A banner will be display on the bottom of the page, while the custommer don't ac
     This user story will be validated when a banner will prevent the custommers than our website is using cookies
 </details>
 
+***
+## US20 - As a user, I want to play with different rules for President so I can change the way I play
+
+-Description:<br>
+Adding game-changing rules to President will provide a new and fresh way to play with the cards in your hand.
+
+
+<details>
+<summary> US20.1 - Eight Stop </summary>
+### US20.1 - As a user, I want to stop the round using the 8 card to give myself an advantage.
+
+-Description: <br>
+This game modifier makes the eight cards more powerful in a game of President. When a player plays any number of 8s, the turn cycle immediately ends. When that happens, that player can start a new sequence.
+<br><br>
+-Validation:<br>
+This user story will be validated when the user can end the round whenever they play an Eight card.
+</details>
+
+<details>
+<summary> US20.2 - Revolution </summary>
+### US20.2 -  As a user, I want to play a set (four cards) of the same value to reverse the game's card strength.
+
+-Description: <br>
+When a player plays all four cards of the same value (a set), card strength reverses! That means that 3 is now the strongest card and 2 is the weakest card. This effect lasts until the end of the round or someone also plays a set during a round.
+<br><br>
+-Validation: <br>
+This user story will be validated when the user can end the round and reverse card strength whenever they play a set.
+
+</details>
