@@ -3,6 +3,7 @@
 
 
 # Rapports
+* R0. [Link & video](https://github.com/DeDryverC/PresidentOnline/wiki/)
 * R1. [Description](https://github.com/DeDryverC/PresidentOnline/wiki/Description)
 * R2. [Backlog](https://github.com/DeDryverC/PresidentOnline/wiki/Backlog)
 * R3. [Backend Technology Choice](https://github.com/DeDryverC/PresidentOnline/wiki/Backend-Tech-Choice.)
