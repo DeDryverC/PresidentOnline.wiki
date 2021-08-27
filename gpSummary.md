@@ -24,3 +24,10 @@ En ce qui concerne le temps passé sur le projet j’ai encodé plus ou moins 13
 
 En conclusion de ce projet je suis tout de même fier car j’ai appris à utiliser toutes les technologies dont nous nous sommes servi et je me sens beaucoup plus à l’aise qu’au début du projet, et même si le site n’est pas entièrement fonctionnel à cause d’une technologie que nous avons utilisé je me sens apte à créer un site fonctionnel avec ce que j’ai appris.
 
+
+## De Dryver Cédric
+
+
+Dans ce projet, j'ai fais toute la partie mécanique du jeu, afin que les règles que nous avions définis puissent être appliqués et qu'il soit possible de jouer concrètement au jeu du président, j'ai donc essentiellement travailler sur le game.js, ainsi que dans le server.js au niveau du backend afin de traiter les réponses sockets. Le code game.js marche très bien localement, malgré quelques bugs par ci par la mais cela reste jouable sauf dans certains cas spécifique.
+Malheureusement, je suis déçu que la partie ou j'ai donné tant d'effort ne fonctionne pas en ligne car, cela étant dis plus tôt, nous avons rencontrer des problèmes avec socket.io lors du déploiement en ligne. J'ai essayer d'aider au maximum mes 2 collaborateurs qui travaillaient dessus, mais le problème persiste.
+En conclusion, j'ai beaucoup appris pendant ce projet, j'ai appris a mieux maitriser le Javascript, ainsi que le fonctionnement backend / frontend, j'ai aussi amélioré mes connaissances pour ReactJS et socketIO ainsi que NodeJs, que j'utiliserais sûrement pour mes prochains projets en développement Web.
