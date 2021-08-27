@@ -9,3 +9,5 @@ It test our page to see if we have different component inside.
 sources : 
 * https://testing-library.com/docs/queries/about/
 * https://fr.reactjs.org/docs/testing-recipes.html
+
+## We don't have any integration or end-to-end test
