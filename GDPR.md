@@ -18,7 +18,7 @@ If we don't respect the GDPR, we risk having a fine from approximately 20 millio
 
 But, if the website was, we should applicate some rules : 
 
-* A user can accept, or decline the Terms of Service
+* A user can accept, or not, the Terms of Service
 
 * A user can have an acces to our Terms of Service
 
