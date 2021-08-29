@@ -419,7 +419,7 @@ A banner will be display on the bottom of the page, while the custommer don't ac
 </details>
 
 ***
-## US20 - As a user, I want to play with different rules for President so I can change the way I play
+## US20 - As a user, I want to play with different rules for President so I can change the way I play [Gabrielle]
 
 -Description:<br>
 Adding game-changing rules to President will provide a new and fresh way to play with the cards in your hand.
